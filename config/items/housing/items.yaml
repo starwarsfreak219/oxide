@@ -7,7 +7,7 @@
   slot: !Equipment None
   model_name: Furniture_TCGTrophies_ThreeCards.adr
   item_type: 29
-  category: 0
+  category: 213
   max_stack_size: 1000
 
 # Silver Card Commander Trophy
@@ -18,7 +18,7 @@
   slot: !Equipment None
   model_name: Furniture_TCGTrophies_TwoCards.adr
   item_type: 29
-  category: 0
+  category: 213
   max_stack_size: 1000
 
 # Bronze Card Commander Trophy
@@ -29,7 +29,7 @@
   slot: !Equipment None
   model_name: Furniture_TCGTrophies_OneCard.adr
   item_type: 29
-  category: 0
+  category: 213
   max_stack_size: 1000
 
 # Gungan Bed
@@ -88,7 +88,7 @@
   slot: !Equipment None
   model_name: Furniture_Gungan_Painting01.adr
   item_type: 29
-  category: 0
+  category: 208
   max_stack_size: 1000
   cost: 750
 
@@ -100,7 +100,7 @@
   slot: !Equipment None
   model_name: Furniture_Gungan_PottedPlant01.adr
   item_type: 29
-  category: 0
+  category: 208
   max_stack_size: 1000
   cost: 50
 
@@ -112,7 +112,7 @@
   slot: !Equipment None
   model_name: Furniture_Gungan_Rug01.adr
   item_type: 29
-  category: 0
+  category: 208
   max_stack_size: 1000
   cost: 250
 
@@ -136,7 +136,7 @@
   slot: !Equipment None
   model_name: Furniture_MiniShips_DroidControlShip01.adr
   item_type: 29
-  category: 0
+  category: 208
   max_stack_size: 1000
   cost: 250
 
@@ -160,7 +160,7 @@
   slot: !Equipment None
   model_name: Furniture_CoruscantLowClass_BigLamp01.adr
   item_type: 29
-  category: 0
+  category: 210
   max_stack_size: 1000
   cost: 250
 
@@ -208,7 +208,7 @@
   slot: !Equipment None
   model_name: Furniture_CoruscantLowClass_SmallLamp01.adr
   item_type: 29
-  category: 0
+  category: 210
   max_stack_size: 1000
   cost: 50
 
@@ -232,7 +232,7 @@
   slot: !Equipment None
   model_name: Furniture_CoruscantLowClass_SmallWorkStation01.adr
   item_type: 29
-  category: 0
+  category: 207
   max_stack_size: 1000
   cost: 200
 
@@ -288,7 +288,7 @@
   slot: !Equipment None
   model_name: Furniture_Kashyyyk_Lamp01.adr
   item_type: 29
-  category: 0
+  category: 210
   max_stack_size: 1000
 
 # Kashyyyk Rug
@@ -446,7 +446,7 @@
   slot: !Equipment None
   model_name: Furniture_Starship_ControlPanel01.adr
   item_type: 29
-  category: 0
+  category: 207
   max_stack_size: 1000
   cost: 400
   members: true
@@ -511,7 +511,7 @@
   slot: !Equipment None
   model_name: Furniture_MiniFigures_AnakinSkywalker01.adr
   item_type: 29
-  category: 0
+  category: 208
   max_stack_size: 1000
   cost: 500
 
@@ -523,7 +523,7 @@
   slot: !Equipment None
   model_name: Furniture_MiniFigures_CaptainRex01.adr
   item_type: 29
-  category: 0
+  category: 208
   max_stack_size: 1000
   cost: 250
 
@@ -535,7 +535,7 @@
   slot: !Equipment None
   model_name: Furniture_MiniFigures_MaceWindu01.adr
   item_type: 29
-  category: 0
+  category: 208
   max_stack_size: 1000
   cost: 250
 
@@ -547,7 +547,7 @@
   slot: !Equipment None
   model_name: Furniture_MiniFigures_ObiwanKenobi01.adr
   item_type: 29
-  category: 0
+  category: 208
   max_stack_size: 1000
   cost: 250
 
@@ -559,7 +559,7 @@
   slot: !Equipment None
   model_name: Furniture_MiniFigures_Yoda01.adr
   item_type: 29
-  category: 0
+  category: 208
   max_stack_size: 1000
   cost: 250
 
@@ -571,7 +571,7 @@
   slot: !Equipment None
   model_name: Furniture_MiniShips_BankingClanFrigate01.adr
   item_type: 29
-  category: 0
+  category: 208
   max_stack_size: 1000
   cost: 250
 
@@ -583,7 +583,7 @@
   slot: !Equipment None
   model_name: Furniture_MiniShips_JediStarfighter01.adr
   item_type: 29
-  category: 0
+  category: 208
   max_stack_size: 1000
   cost: 300
   members: true
@@ -596,7 +596,7 @@
   slot: !Equipment None
   model_name: Furniture_MiniShips_RepublicDestroyer.adr
   item_type: 29
-  category: 0
+  category: 208
   max_stack_size: 1000
   cost: 300
   members: true
@@ -609,7 +609,7 @@
   slot: !Equipment None
   model_name: Furniture_MiniShips_StarfighterHyperspacering01.adr
   item_type: 29
-  category: 0
+  category: 208
   max_stack_size: 1000
   cost: 300
   members: true
@@ -622,7 +622,7 @@
   slot: !Equipment None
   model_name: Furniture_MiniShips_TorrentV19.adr
   item_type: 29
-  category: 0
+  category: 208
   max_stack_size: 1000
   cost: 300
   members: true
@@ -635,7 +635,7 @@
   slot: !Equipment None
   model_name: Furniture_MiniShips_TradeFedLandingCraft.adr
   item_type: 29
-  category: 0
+  category: 208
   max_stack_size: 1000
   cost: 250
 
@@ -647,7 +647,7 @@
   slot: !Equipment None
   model_name: Furniture_MiniShips_TradeFedTrifighter01.adr
   item_type: 29
-  category: 0
+  category: 208
   max_stack_size: 1000
   cost: 500
 
@@ -659,7 +659,7 @@
   slot: !Equipment None
   model_name: Furniture_MiniShips_VultureDroid01.adr
   item_type: 29
-  category: 0
+  category: 208
   max_stack_size: 1000
   cost: 250
 
@@ -671,7 +671,7 @@
   slot: !Equipment None
   model_name: Furniture_MiniShips_YWing01.adr
   item_type: 29
-  category: 0
+  category: 208
   max_stack_size: 1000
   cost: 300
   members: true
@@ -736,7 +736,7 @@
   slot: !Equipment None
   model_name: Furniture_CoruscantHighClass_Lamp01.adr
   item_type: 29
-  category: 0
+  category: 210
   max_stack_size: 1000
   cost: 50
   members: true
@@ -788,7 +788,7 @@
   slot: !Equipment None
   model_name: Furniture_CoruscantHighClass_Tree01.adr
   item_type: 29
-  category: 0
+  category: 208
   max_stack_size: 1000
   cost: 400
   members: true
@@ -801,7 +801,7 @@
   slot: !Equipment None
   model_name: Furniture_MonCalamari_Bath01.adr
   item_type: 29
-  category: 0
+  category: 44
   max_stack_size: 1000
   cost: 500
 
@@ -849,7 +849,7 @@
   slot: !Equipment None
   model_name: Furniture_MonCalamari_Lamp01.adr
   item_type: 29
-  category: 0
+  category: 210
   max_stack_size: 1000
   cost: 750
 
@@ -948,7 +948,7 @@
   slot: !Equipment None
   model_name: Furniture_PartyDeck_FirePit01.adr
   item_type: 29
-  category: 0
+  category: 44
   max_stack_size: 1000
   cost: 2000
   members: true
@@ -961,7 +961,7 @@
   slot: !Equipment None
   model_name: Furniture_PartyDeck_Grill01.adr
   item_type: 29
-  category: 0
+  category: 44
   max_stack_size: 1000
   cost: 800
   members: true
@@ -1025,7 +1025,7 @@
   slot: !Equipment None
   model_name: Furniture_Mandalore_HoloBoard_01.adr
   item_type: 29
-  category: 0
+  category: 207
   max_stack_size: 1000
   cost: 4000
   members: true
@@ -1051,7 +1051,7 @@
   slot: !Equipment None
   model_name: Furniture_Mandalore_ControlConsole_01.adr
   item_type: 29
-  category: 0
+  category: 207
   max_stack_size: 1000
   cost: 2000
   members: true
@@ -1064,7 +1064,7 @@
   slot: !Equipment None
   model_name: Furniture_Mandalore_DormComputer.adr
   item_type: 29
-  category: 0
+  category: 207
   max_stack_size: 1000
   cost: 3000
   members: true
@@ -1077,7 +1077,7 @@
   slot: !Equipment None
   model_name: Furniture_Mandalore_Topiary_01.adr
   item_type: 29
-  category: 0
+  category: 208
   max_stack_size: 1000
   cost: 1000
   members: true
@@ -1116,9 +1116,9 @@
   slot: !Equipment None
   model_name: Furniture_Mandalore_FishTank.adr
   item_type: 29
-  category: 0
+  category: 44
   max_stack_size: 1000
-  cost: 4000
+  cost: 3999
   members: true
 
 # Large Triple Bars
@@ -1334,7 +1334,7 @@
   slot: !Equipment None
   model_name: Furniture_Cargo_Catwalk01.adr
   item_type: 29
-  category: 0
+  category: 206
   max_stack_size: 1000
   cost: 175
   members: true
@@ -1347,7 +1347,7 @@
   slot: !Equipment None
   model_name: Furniture_Cargo_Footlocker02.adr
   item_type: 29
-  category: 0
+  category: 206
   max_stack_size: 1000
   cost: 250
   members: true
@@ -1435,7 +1435,7 @@
   slot: !Equipment None
   model_name: Furniture_Cargo_Catwalk04.adr
   item_type: 29
-  category: 0
+  category: 206
   max_stack_size: 1000
   cost: 200
   members: true
@@ -1525,7 +1525,7 @@
   slot: !Equipment None
   model_name: Furniture_Geonosis_TrophyCase01.adr
   item_type: 29
-  category: 0
+  category: 213
   max_stack_size: 1000
 
 # Large Standard Crate
@@ -1536,7 +1536,7 @@
   slot: !Equipment None
   model_name: Furniture_BuildingSetGeneric_BoxLarge01.adr
   item_type: 29
-  category: 0
+  category: 206
   max_stack_size: 1000
   cost: 80
 
@@ -1548,7 +1548,7 @@
   slot: !Equipment None
   model_name: Furniture_BuildingSetGeneric_BoxMedium01.adr
   item_type: 29
-  category: 0
+  category: 206
   max_stack_size: 1000
   cost: 40
 
@@ -1560,7 +1560,7 @@
   slot: !Equipment None
   model_name: Furniture_BuildingSetGeneric_BoxSmall01.adr
   item_type: 29
-  category: 0
+  category: 206
   max_stack_size: 1000
   cost: 20
 
@@ -1572,7 +1572,7 @@
   slot: !Equipment None
   model_name: Furniture_BuildingSetGeneric_Ceiling01.adr
   item_type: 29
-  category: 0
+  category: 206
   max_stack_size: 1000
   cost: 50
 
@@ -1584,7 +1584,7 @@
   slot: !Equipment None
   model_name: Furniture_BuildingSetGeneric_Door01.adr
   item_type: 29
-  category: 0
+  category: 206
   max_stack_size: 1000
   cost: 100
 
@@ -1596,7 +1596,7 @@
   slot: !Equipment None
   model_name: Furniture_BuildingSetGeneric_Floor01.adr
   item_type: 29
-  category: 0
+  category: 206
   max_stack_size: 1000
   cost: 50
 
@@ -1608,7 +1608,7 @@
   slot: !Equipment None
   model_name: Furniture_BuildingSetGeneric_Wall01.adr
   item_type: 29
-  category: 0
+  category: 206
   max_stack_size: 1000
   cost: 100
 
@@ -1620,7 +1620,7 @@
   slot: !Equipment None
   model_name: Furniture_BuildingSetGeneric_Window01.adr
   item_type: 29
-  category: 0
+  category: 206
   max_stack_size: 1000
   cost: 100
 
@@ -1632,7 +1632,7 @@
   slot: !Equipment None
   model_name: Furniture_BuildingSetMustafar_Ceiling01.adr
   item_type: 29
-  category: 0
+  category: 206
   max_stack_size: 1000
   cost: 50
 
@@ -1644,7 +1644,7 @@
   slot: !Equipment None
   model_name: Furniture_BuildingSetMustafar_Crate_Large01.adr
   item_type: 29
-  category: 0
+  category: 206
   max_stack_size: 1000
   cost: 80
 
@@ -1656,7 +1656,7 @@
   slot: !Equipment None
   model_name: Furniture_BuildingSetMustafar_Crate_Meium01.adr
   item_type: 29
-  category: 0
+  category: 206
   max_stack_size: 1000
   cost: 40
 
@@ -1668,7 +1668,7 @@
   slot: !Equipment None
   model_name: Furniture_BuildingSetMustafar_Crate_Small01.adr
   item_type: 29
-  category: 0
+  category: 206
   max_stack_size: 1000
   cost: 20
 
@@ -1680,7 +1680,7 @@
   slot: !Equipment None
   model_name: Furniture_BuildingSetMustafar_Doorway01.adr
   item_type: 29
-  category: 0
+  category: 206
   max_stack_size: 1000
   cost: 100
 
@@ -1692,7 +1692,7 @@
   slot: !Equipment None
   model_name: Furniture_BuildingSetMustafar_Floor01.adr
   item_type: 29
-  category: 0
+  category: 206
   max_stack_size: 1000
   cost: 50
 
@@ -1704,7 +1704,7 @@
   slot: !Equipment None
   model_name: Furniture_BuildingSetMustafar_Lava_Rock01.adr
   item_type: 29
-  category: 0
+  category: 44
   max_stack_size: 1000
   cost: 250
 
@@ -1716,7 +1716,7 @@
   slot: !Equipment None
   model_name: Furniture_BuildingSetMustafar_Pipes01.adr
   item_type: 29
-  category: 0
+  category: 44
   max_stack_size: 1000
   cost: 250
 
@@ -1728,7 +1728,7 @@
   slot: !Equipment None
   model_name: Furniture_BuildingSetMustafar_Wall01.adr
   item_type: 29
-  category: 0
+  category: 206
   max_stack_size: 1000
   cost: 100
 
@@ -1740,7 +1740,7 @@
   slot: !Equipment None
   model_name: Furniture_BuildingSetMustafar_Window01.adr
   item_type: 29
-  category: 0
+  category: 206
   max_stack_size: 1000
   cost: 100
 
@@ -1752,7 +1752,7 @@
   slot: !Equipment None
   model_name: Furniture_BuildingSetRyloth_Bunker01.adr
   item_type: 29
-  category: 0
+  category: 44
   max_stack_size: 1000
   cost: 500
 
@@ -1764,7 +1764,7 @@
   slot: !Equipment None
   model_name: Furniture_BuildingSetRyloth_Ceiling01.adr
   item_type: 29
-  category: 0
+  category: 206
   max_stack_size: 1000
   cost: 50
 
@@ -1776,7 +1776,7 @@
   slot: !Equipment None
   model_name: Furniture_BuildingSetRyloth_Crate_LArge_01.adr
   item_type: 29
-  category: 0
+  category: 206
   max_stack_size: 1000
   cost: 80
 
@@ -1788,7 +1788,7 @@
   slot: !Equipment None
   model_name: Furniture_BuildingSetRyloth_Crate_Medium_01.adr
   item_type: 29
-  category: 0
+  category: 206
   max_stack_size: 1000
   cost: 40
 
@@ -1800,7 +1800,7 @@
   slot: !Equipment None
   model_name: Furniture_BuildingSetRyloth_Crate_Small_01.adr
   item_type: 29
-  category: 0
+  category: 206
   max_stack_size: 1000
   cost: 20
 
@@ -1812,7 +1812,7 @@
   slot: !Equipment None
   model_name: Furniture_BuildingSetRyloth_Floor01.adr
   item_type: 29
-  category: 0
+  category: 206
   max_stack_size: 1000
   cost: 50
 
@@ -1824,7 +1824,7 @@
   slot: !Equipment None
   model_name: Furniture_BuildingSetRyloth_SmallRockSpire_01.adr
   item_type: 29
-  category: 0
+  category: 44
   max_stack_size: 1000
   cost: 500
 
@@ -1836,7 +1836,7 @@
   slot: !Equipment None
   model_name: Furniture_BuildingSetRyloth_Wall01.adr
   item_type: 29
-  category: 0
+  category: 206
   max_stack_size: 1000
   cost: 100
 
@@ -1848,7 +1848,7 @@
   slot: !Equipment None
   model_name: Furniture_BuildingSetRyloth_Window01.adr
   item_type: 29
-  category: 0
+  category: 206
   max_stack_size: 1000
   cost: 100
 
@@ -1860,7 +1860,7 @@
   slot: !Equipment None
   model_name: Furniture_BuildingSetRyloth_Door01.adr
   item_type: 29
-  category: 0
+  category: 206
   max_stack_size: 1000
   cost: 100
 
@@ -1872,7 +1872,7 @@
   slot: !Equipment None
   model_name: Furniture_BuildingSetKamino_CannisterLarge01.adr
   item_type: 29
-  category: 0
+  category: 206
   max_stack_size: 1000
   cost: 80
 
@@ -1884,7 +1884,7 @@
   slot: !Equipment None
   model_name: Furniture_BuildingSetKamino_CannisterMedium01.adr
   item_type: 29
-  category: 0
+  category: 206
   max_stack_size: 1000
   cost: 40
 
@@ -1896,7 +1896,7 @@
   slot: !Equipment None
   model_name: Furniture_BuildingSetKamino_CannisterSmall01.adr
   item_type: 29
-  category: 0
+  category: 206
   max_stack_size: 1000
   cost: 20
 
@@ -1908,7 +1908,7 @@
   slot: !Equipment None
   model_name: Furniture_BuildingSetKamino_Ceiling01.adr
   item_type: 29
-  category: 0
+  category: 206
   max_stack_size: 1000
   cost: 50
 
@@ -1920,7 +1920,7 @@
   slot: !Equipment None
   model_name: Furniture_BuildingSetKamino_Door01.adr
   item_type: 29
-  category: 0
+  category: 206
   max_stack_size: 1000
   cost: 100
 
@@ -1932,7 +1932,7 @@
   slot: !Equipment None
   model_name: Furniture_BuildingSetKamino_Floor01.adr
   item_type: 29
-  category: 0
+  category: 206
   max_stack_size: 1000
   cost: 50
 
@@ -1944,7 +1944,7 @@
   slot: !Equipment None
   model_name: Furniture_BuildingSetKamino_Tower01.adr
   item_type: 29
-  category: 0
+  category: 44
   max_stack_size: 1000
   cost: 500
 
@@ -1956,7 +1956,7 @@
   slot: !Equipment None
   model_name: Furniture_BuildingSetKamino_Tower02.adr
   item_type: 29
-  category: 0
+  category: 44
   max_stack_size: 1000
   cost: 500
 
@@ -1968,7 +1968,7 @@
   slot: !Equipment None
   model_name: Furniture_BuildingSetKamino_Wall01.adr
   item_type: 29
-  category: 0
+  category: 206
   max_stack_size: 1000
   cost: 100
 
@@ -1980,7 +1980,7 @@
   slot: !Equipment None
   model_name: Furniture_BuildingSetKamino_Window01.adr
   item_type: 29
-  category: 0
+  category: 206
   max_stack_size: 1000
   cost: 100
 
@@ -1992,7 +1992,7 @@
   slot: !Equipment None
   model_name: Furniture_Fatheads_Ahsoka_01.adr
   item_type: 29
-  category: 0
+  category: 208
   max_stack_size: 1000
   cost: 50
 
@@ -2004,7 +2004,7 @@
   slot: !Equipment None
   model_name: Furniture_Fatheads_Anakin_01.adr
   item_type: 29
-  category: 0
+  category: 208
   max_stack_size: 1000
   cost: 50
 
@@ -2016,7 +2016,7 @@
   slot: !Equipment None
   model_name: Furniture_Fatheads_C3PO_01.adr
   item_type: 29
-  category: 0
+  category: 208
   max_stack_size: 1000
   cost: 50
 
@@ -2028,7 +2028,7 @@
   slot: !Equipment None
   model_name: Furniture_Fatheads_CloneTrooler_01.adr
   item_type: 29
-  category: 0
+  category: 208
   max_stack_size: 1000
   cost: 100
   members: true
@@ -2041,7 +2041,7 @@
   slot: !Equipment None
   model_name: Furniture_Fatheads_Cody_01.adr
   item_type: 29
-  category: 0
+  category: 208
   max_stack_size: 1000
   cost: 200
   members: true
@@ -2054,7 +2054,7 @@
   slot: !Equipment None
   model_name: Furniture_Fatheads_CommanderStone_01.adr
   item_type: 29
-  category: 0
+  category: 208
   max_stack_size: 1000
   cost: 150
   members: true
@@ -2067,7 +2067,7 @@
   slot: !Equipment None
   model_name: Furniture_Fatheads_ObiWan_01.adr
   item_type: 29
-  category: 0
+  category: 208
   max_stack_size: 1000
   cost: 50
 
@@ -2079,7 +2079,7 @@
   slot: !Equipment None
   model_name: Furniture_Fatheads_R2D2_01.adr
   item_type: 29
-  category: 0
+  category: 208
   max_stack_size: 1000
   cost: 50
 
@@ -2091,7 +2091,7 @@
   slot: !Equipment None
   model_name: Furniture_Fatheads_Rex_01.adr
   item_type: 29
-  category: 0
+  category: 208
   max_stack_size: 1000
   cost: 300
   members: true
@@ -2104,7 +2104,7 @@
   slot: !Equipment None
   model_name: Furniture_Archives_AnimatedBust01.adr
   item_type: 29
-  category: 0
+  category: 208
   max_stack_size: 1000
   cost: 2000
   members: true
@@ -2143,7 +2143,7 @@
   slot: !Equipment None
   model_name: Furniture_Archives_Desk01.adr
   item_type: 29
-  category: 0
+  category: 207
   max_stack_size: 1000
   cost: 750
   members: true
@@ -2194,7 +2194,7 @@
   slot: !Equipment None
   model_name: Furniture_WarRoom_Computer01.adr
   item_type: 29
-  category: 0
+  category: 207
   max_stack_size: 1000
   cost: 500
 
@@ -2206,7 +2206,7 @@
   slot: !Equipment None
   model_name: Furniture_WarRoom_Computer02.adr
   item_type: 29
-  category: 0
+  category: 207
   max_stack_size: 1000
   cost: 350
 
@@ -2218,7 +2218,7 @@
   slot: !Equipment None
   model_name: Furniture_WarRoom_Computer03.adr
   item_type: 29
-  category: 0
+  category: 207
   max_stack_size: 1000
   cost: 250
 
@@ -2242,7 +2242,7 @@
   slot: !Equipment None
   model_name: Furniture_WarRoom_Light01.adr
   item_type: 29
-  category: 0
+  category: 210
   max_stack_size: 1000
   cost: 150
 
@@ -2254,7 +2254,7 @@
   slot: !Equipment None
   model_name: Furniture_WarRoom_Screen01.adr
   item_type: 29
-  category: 0
+  category: 207
   max_stack_size: 1000
   cost: 500
 
@@ -2266,7 +2266,7 @@
   slot: !Equipment None
   model_name: Furniture_WarRoom_WallScreen01.adr
   item_type: 29
-  category: 0
+  category: 207
   max_stack_size: 1000
   cost: 500
 
@@ -2278,7 +2278,7 @@
   slot: !Equipment None
   model_name: Furniture_WarRoom_WallScreen02.adr
   item_type: 29
-  category: 0
+  category: 207
   max_stack_size: 1000
   cost: 500
 
@@ -2290,7 +2290,7 @@
   slot: !Equipment None
   model_name: Furniture_Turrets_AntiAir_Rank1.adr
   item_type: 29
-  category: 0
+  category: 212
   max_stack_size: 1000
   cost: 300
   members: true
@@ -2303,7 +2303,7 @@
   slot: !Equipment None
   model_name: Furniture_Turrets_AntiAir_Rank2.adr
   item_type: 29
-  category: 0
+  category: 212
   max_stack_size: 1000
   cost: 350
   members: true
@@ -2316,7 +2316,7 @@
   slot: !Equipment None
   model_name: Furniture_Turrets_AntiAir_Rank3.adr
   item_type: 29
-  category: 0
+  category: 212
   max_stack_size: 1000
   cost: 400
   members: true
@@ -2329,7 +2329,7 @@
   slot: !Equipment None
   model_name: Furniture_Turrets_AntiAir_Rank4.adr
   item_type: 29
-  category: 0
+  category: 212
   max_stack_size: 1000
   cost: 450
   members: true
@@ -2342,7 +2342,7 @@
   slot: !Equipment None
   model_name: Furniture_Turrets_AntiAir_Rank5.adr
   item_type: 29
-  category: 0
+  category: 212
   max_stack_size: 1000
   cost: 600
   members: true
@@ -2355,7 +2355,7 @@
   slot: !Equipment None
   model_name: Furniture_Turrets_ArcTrooper_Rank1.adr
   item_type: 29
-  category: 0
+  category: 212
   max_stack_size: 1000
   cost: 450
 
@@ -2367,7 +2367,7 @@
   slot: !Equipment None
   model_name: Furniture_Turrets_ArcTrooper_Rank2.adr
   item_type: 29
-  category: 0
+  category: 212
   max_stack_size: 1000
   cost: 500
 
@@ -2379,7 +2379,7 @@
   slot: !Equipment None
   model_name: Furniture_Turrets_ArcTrooper_Rank3.adr
   item_type: 29
-  category: 0
+  category: 212
   max_stack_size: 1000
   cost: 700
 
@@ -2391,7 +2391,7 @@
   slot: !Equipment None
   model_name: Furniture_Turrets_ArcTrooper_Rank4.adr
   item_type: 29
-  category: 0
+  category: 212
   max_stack_size: 1000
   cost: 750
 
@@ -2403,7 +2403,7 @@
   slot: !Equipment None
   model_name: Furniture_Turrets_ArcTrooper_Rank5.adr
   item_type: 29
-  category: 0
+  category: 212
   max_stack_size: 1000
   cost: 1000
 
@@ -2415,7 +2415,7 @@
   slot: !Equipment None
   model_name: Furniture_Turrets_BlasterTurret_Rank1.adr
   item_type: 29
-  category: 0
+  category: 212
   max_stack_size: 1000
   cost: 250
   members: true
@@ -2428,7 +2428,7 @@
   slot: !Equipment None
   model_name: Furniture_Turrets_BlasterTurret_Rank2.adr
   item_type: 29
-  category: 0
+  category: 212
   max_stack_size: 1000
   cost: 300
   members: true
@@ -2441,7 +2441,7 @@
   slot: !Equipment None
   model_name: Furniture_Turrets_BlasterTurret_Rank3.adr
   item_type: 29
-  category: 0
+  category: 212
   max_stack_size: 1000
   cost: 350
   members: true
@@ -2454,7 +2454,7 @@
   slot: !Equipment None
   model_name: Furniture_Turrets_BlasterTurret_Rank4.adr
   item_type: 29
-  category: 0
+  category: 212
   max_stack_size: 1000
   cost: 400
   members: true
@@ -2467,7 +2467,7 @@
   slot: !Equipment None
   model_name: Furniture_Turrets_BlasterTurret_Rank5.adr
   item_type: 29
-  category: 0
+  category: 212
   max_stack_size: 1000
   cost: 500
   members: true
@@ -2480,7 +2480,7 @@
   slot: !Equipment None
   model_name: Furniture_Turrets_Deactivator_Rank1.adr
   item_type: 29
-  category: 0
+  category: 212
   max_stack_size: 1000
   cost: 300
   members: true
@@ -2493,7 +2493,7 @@
   slot: !Equipment None
   model_name: Furniture_Turrets_Deactivator_Rank2.adr
   item_type: 29
-  category: 0
+  category: 212
   max_stack_size: 1000
   cost: 350
   members: true
@@ -2506,7 +2506,7 @@
   slot: !Equipment None
   model_name: Furniture_Turrets_Deactivator_Rank3.adr
   item_type: 29
-  category: 0
+  category: 212
   max_stack_size: 1000
   cost: 400
   members: true
@@ -2519,7 +2519,7 @@
   slot: !Equipment None
   model_name: Furniture_Turrets_Deactivator_Rank4.adr
   item_type: 29
-  category: 0
+  category: 212
   max_stack_size: 1000
   cost: 450
   members: true
@@ -2532,7 +2532,7 @@
   slot: !Equipment None
   model_name: Furniture_Turrets_Deactivator_Rank5.adr
   item_type: 29
-  category: 0
+  category: 212
   max_stack_size: 1000
   cost: 600
   members: true
@@ -2545,7 +2545,7 @@
   slot: !Equipment None
   model_name: Furniture_Turrets_EnergyConverter_Rank1.adr
   item_type: 29
-  category: 0
+  category: 212
   max_stack_size: 1000
   cost: 150
   members: true
@@ -2558,7 +2558,7 @@
   slot: !Equipment None
   model_name: Furniture_Turrets_EnergyConverter_Rank2.adr
   item_type: 29
-  category: 0
+  category: 212
   max_stack_size: 1000
   cost: 200
   members: true
@@ -2571,7 +2571,7 @@
   slot: !Equipment None
   model_name: Furniture_Turrets_EnergyConverter_Rank3.adr
   item_type: 29
-  category: 0
+  category: 212
   max_stack_size: 1000
   cost: 250
   members: true
@@ -2584,7 +2584,7 @@
   slot: !Equipment None
   model_name: Furniture_Turrets_EnergyConverter_Rank4.adr
   item_type: 29
-  category: 0
+  category: 212
   max_stack_size: 1000
   cost: 300
   members: true
@@ -2597,7 +2597,7 @@
   slot: !Equipment None
   model_name: Furniture_Turrets_EnergyConverter_Rank5.adr
   item_type: 29
-  category: 0
+  category: 212
   max_stack_size: 1000
   cost: 450
   members: true
@@ -2610,7 +2610,7 @@
   slot: !Equipment None
   model_name: Furniture_Turrets_EnergyGenerator_Rank1.adr
   item_type: 29
-  category: 0
+  category: 212
   max_stack_size: 1000
   cost: 450
 
@@ -2622,7 +2622,7 @@
   slot: !Equipment None
   model_name: Furniture_Turrets_EnergyGenerator_Rank2.adr
   item_type: 29
-  category: 0
+  category: 212
   max_stack_size: 1000
   cost: 500
 
@@ -2634,7 +2634,7 @@
   slot: !Equipment None
   model_name: Furniture_Turrets_EnergyGenerator_Rank3.adr
   item_type: 29
-  category: 0
+  category: 212
   max_stack_size: 1000
   cost: 700
 
@@ -2646,7 +2646,7 @@
   slot: !Equipment None
   model_name: Furniture_Turrets_EnergyGenerator_Rank4.adr
   item_type: 29
-  category: 0
+  category: 212
   max_stack_size: 1000
   cost: 750
 
@@ -2658,7 +2658,7 @@
   slot: !Equipment None
   model_name: Furniture_Turrets_EnergyGenerator_Rank5.adr
   item_type: 29
-  category: 0
+  category: 212
   max_stack_size: 1000
   cost: 1000
 
@@ -2670,7 +2670,7 @@
   slot: !Equipment None
   model_name: Furniture_Turrets_GravityWellProjector_Rank1.adr
   item_type: 29
-  category: 0
+  category: 212
   max_stack_size: 1000
   cost: 450
 
@@ -2682,7 +2682,7 @@
   slot: !Equipment None
   model_name: Furniture_Turrets_GravityWellProjector_Rank2.adr
   item_type: 29
-  category: 0
+  category: 212
   max_stack_size: 1000
   cost: 500
 
@@ -2694,7 +2694,7 @@
   slot: !Equipment None
   model_name: Furniture_Turrets_GravityWellProjector_Rank3.adr
   item_type: 29
-  category: 0
+  category: 212
   max_stack_size: 1000
   cost: 700
 
@@ -2706,7 +2706,7 @@
   slot: !Equipment None
   model_name: Furniture_Turrets_GravityWellProjector_Rank4.adr
   item_type: 29
-  category: 0
+  category: 212
   max_stack_size: 1000
   cost: 750
 
@@ -2718,7 +2718,7 @@
   slot: !Equipment None
   model_name: Furniture_Turrets_GravityWellProjector_Rank5.adr
   item_type: 29
-  category: 0
+  category: 212
   max_stack_size: 1000
   cost: 1000
 
@@ -2730,7 +2730,7 @@
   slot: !Equipment None
   model_name: Furniture_Turrets_IonCannon_Rank1.adr
   item_type: 29
-  category: 0
+  category: 212
   max_stack_size: 1000
   cost: 450
 
@@ -2742,7 +2742,7 @@
   slot: !Equipment None
   model_name: Furniture_Turrets_IonCannon_Rank2.adr
   item_type: 29
-  category: 0
+  category: 212
   max_stack_size: 1000
   cost: 500
 
@@ -2754,7 +2754,7 @@
   slot: !Equipment None
   model_name: Furniture_Turrets_IonCannon_Rank3.adr
   item_type: 29
-  category: 0
+  category: 212
   max_stack_size: 1000
   cost: 700
 
@@ -2766,7 +2766,7 @@
   slot: !Equipment None
   model_name: Furniture_Turrets_IonCannon_Rank4.adr
   item_type: 29
-  category: 0
+  category: 212
   max_stack_size: 1000
   cost: 750
 
@@ -2778,7 +2778,7 @@
   slot: !Equipment None
   model_name: Furniture_Turrets_IonCannon_Rank5.adr
   item_type: 29
-  category: 0
+  category: 212
   max_stack_size: 1000
   cost: 1000
 
@@ -2790,7 +2790,7 @@
   slot: !Equipment None
   model_name: Furniture_Turrets_IonRepeater_Rank1.adr
   item_type: 29
-  category: 0
+  category: 212
   max_stack_size: 1000
   cost: 400
   members: true
@@ -2803,7 +2803,7 @@
   slot: !Equipment None
   model_name: Furniture_Turrets_IonRepeater_Rank2.adr
   item_type: 29
-  category: 0
+  category: 212
   max_stack_size: 1000
   cost: 450
   members: true
@@ -2816,7 +2816,7 @@
   slot: !Equipment None
   model_name: Furniture_Turrets_IonRepeater_Rank3.adr
   item_type: 29
-  category: 0
+  category: 212
   max_stack_size: 1000
   cost: 600
   members: true
@@ -2829,7 +2829,7 @@
   slot: !Equipment None
   model_name: Furniture_Turrets_IonRepeater_Rank4.adr
   item_type: 29
-  category: 0
+  category: 212
   max_stack_size: 1000
   cost: 650
   members: true
@@ -2842,7 +2842,7 @@
   slot: !Equipment None
   model_name: Furniture_Turrets_IonRepeater_Rank5.adr
   item_type: 29
-  category: 0
+  category: 212
   max_stack_size: 1000
   cost: 800
   members: true
@@ -2855,7 +2855,7 @@
   slot: !Equipment None
   model_name: Furniture_Turrets_MissileTurret_Rank1.adr
   item_type: 29
-  category: 0
+  category: 212
   max_stack_size: 1000
   cost: 450
 
@@ -2867,7 +2867,7 @@
   slot: !Equipment None
   model_name: Furniture_Turrets_MissileTurret_Rank2.adr
   item_type: 29
-  category: 0
+  category: 212
   max_stack_size: 1000
   cost: 500
 
@@ -2879,7 +2879,7 @@
   slot: !Equipment None
   model_name: Furniture_Turrets_MissileTurret_Rank3.adr
   item_type: 29
-  category: 0
+  category: 212
   max_stack_size: 1000
   cost: 700
 
@@ -2891,7 +2891,7 @@
   slot: !Equipment None
   model_name: Furniture_Turrets_MissileTurret_Rank4.adr
   item_type: 29
-  category: 0
+  category: 212
   max_stack_size: 1000
   cost: 750
 
@@ -2903,7 +2903,7 @@
   slot: !Equipment None
   model_name: Furniture_Turrets_MissileTurret_Rank5.adr
   item_type: 29
-  category: 0
+  category: 212
   max_stack_size: 1000
   cost: 1000
 
@@ -2915,7 +2915,7 @@
   slot: !Equipment None
   model_name: Furniture_Turrets_MortarCannon_Rank1.adr
   item_type: 29
-  category: 0
+  category: 212
   max_stack_size: 1000
   cost: 450
 
@@ -2927,7 +2927,7 @@
   slot: !Equipment None
   model_name: Furniture_Turrets_MortarCannon_Rank2.adr
   item_type: 29
-  category: 0
+  category: 212
   max_stack_size: 1000
   cost: 500
 
@@ -2939,7 +2939,7 @@
   slot: !Equipment None
   model_name: Furniture_Turrets_MortarCannon_Rank3.adr
   item_type: 29
-  category: 0
+  category: 212
   max_stack_size: 1000
   cost: 700
 
@@ -2951,7 +2951,7 @@
   slot: !Equipment None
   model_name: Furniture_Turrets_MortarCannon_Rank4.adr
   item_type: 29
-  category: 0
+  category: 212
   max_stack_size: 1000
   cost: 750
 
@@ -2963,7 +2963,7 @@
   slot: !Equipment None
   model_name: Furniture_Turrets_MortarCannon_Rank5.adr
   item_type: 29
-  category: 0
+  category: 212
   max_stack_size: 1000
   cost: 1000
 
@@ -2975,7 +2975,7 @@
   slot: !Equipment None
   model_name: Furniture_Turrets_ParticleBeam_Rank1.adr
   item_type: 29
-  category: 0
+  category: 212
   max_stack_size: 1000
   cost: 250
   members: true
@@ -2988,7 +2988,7 @@
   slot: !Equipment None
   model_name: Furniture_Turrets_ParticleBeam_Rank2.adr
   item_type: 29
-  category: 0
+  category: 212
   max_stack_size: 1000
   cost: 300
   members: true
@@ -3001,7 +3001,7 @@
   slot: !Equipment None
   model_name: Furniture_Turrets_ParticleBeam_Rank3.adr
   item_type: 29
-  category: 0
+  category: 212
   max_stack_size: 1000
   cost: 350
   members: true
@@ -3014,7 +3014,7 @@
   slot: !Equipment None
   model_name: Furniture_Turrets_ParticleBeam_Rank4.adr
   item_type: 29
-  category: 0
+  category: 212
   max_stack_size: 1000
   cost: 400
   members: true
@@ -3027,7 +3027,7 @@
   slot: !Equipment None
   model_name: Furniture_Turrets_ParticleBeam_Rank5.adr
   item_type: 29
-  category: 0
+  category: 212
   max_stack_size: 1000
   cost: 500
   members: true
@@ -3040,7 +3040,7 @@
   slot: !Equipment None
   model_name: Furniture_Turrets_PowerSurger_Rank1.adr
   item_type: 29
-  category: 0
+  category: 212
   max_stack_size: 1000
   cost: 450
 
@@ -3052,7 +3052,7 @@
   slot: !Equipment None
   model_name: Furniture_Turrets_PowerSurger_Rank2.adr
   item_type: 29
-  category: 0
+  category: 212
   max_stack_size: 1000
   cost: 500
 
@@ -3064,7 +3064,7 @@
   slot: !Equipment None
   model_name: Furniture_Turrets_PowerSurger_Rank3.adr
   item_type: 29
-  category: 0
+  category: 212
   max_stack_size: 1000
   cost: 700
 
@@ -3076,7 +3076,7 @@
   slot: !Equipment None
   model_name: Furniture_Turrets_PowerSurger_Rank4.adr
   item_type: 29
-  category: 0
+  category: 212
   max_stack_size: 1000
   cost: 750
 
@@ -3088,7 +3088,7 @@
   slot: !Equipment None
   model_name: Furniture_Turrets_PowerSurger_Rank5.adr
   item_type: 29
-  category: 0
+  category: 212
   max_stack_size: 1000
   cost: 1000
 
@@ -3100,7 +3100,7 @@
   slot: !Equipment None
   model_name: Furniture_Turrets_RepeatingBlaster_Rank1.adr
   item_type: 29
-  category: 0
+  category: 212
   cost: 0
   max_stack_size: 1000
 
@@ -3112,7 +3112,7 @@
   slot: !Equipment None
   model_name: Furniture_Turrets_RepeatingBlaster_Rank2.adr
   item_type: 29
-  category: 0
+  category: 212
   cost: 0
   max_stack_size: 1000
 
@@ -3124,7 +3124,7 @@
   slot: !Equipment None
   model_name: Furniture_Turrets_RepeatingBlaster_Rank3.adr
   item_type: 29
-  category: 0
+  category: 212
   cost: 0
   max_stack_size: 1000
 
@@ -3136,7 +3136,7 @@
   slot: !Equipment None
   model_name: Furniture_Turrets_RepeatingBlaster_Rank4.adr
   item_type: 29
-  category: 0
+  category: 212
   cost: 0
   max_stack_size: 1000
 
@@ -3148,7 +3148,7 @@
   slot: !Equipment None
   model_name: Furniture_Turrets_RepeatingBlaster_Rank5.adr
   item_type: 29
-  category: 0
+  category: 212
   cost: 0
   max_stack_size: 1000
 
@@ -3160,7 +3160,7 @@
   slot: !Equipment None
   model_name: Furniture_Turrets_ThermalGrenadeTurret_Rank1.adr
   item_type: 29
-  category: 0
+  category: 212
   max_stack_size: 1000
   cost: 450
 
@@ -3172,7 +3172,7 @@
   slot: !Equipment None
   model_name: Furniture_Turrets_ThermalGrenadeTurret_Rank2.adr
   item_type: 29
-  category: 0
+  category: 212
   max_stack_size: 1000
   cost: 500
 
@@ -3184,7 +3184,7 @@
   slot: !Equipment None
   model_name: Furniture_Turrets_ThermalGrenadeTurret_Rank3.adr
   item_type: 29
-  category: 0
+  category: 212
   max_stack_size: 1000
   cost: 700
 
@@ -3196,7 +3196,7 @@
   slot: !Equipment None
   model_name: Furniture_Turrets_ThermalGrenadeTurret_Rank4.adr
   item_type: 29
-  category: 0
+  category: 212
   max_stack_size: 1000
   cost: 750
 
@@ -3208,7 +3208,7 @@
   slot: !Equipment None
   model_name: Furniture_Turrets_ThermalGrenadeTurret_Rank5.adr
   item_type: 29
-  category: 0
+  category: 212
   max_stack_size: 1000
   cost: 1000
 
@@ -3220,7 +3220,7 @@
   slot: !Equipment None
   model_name: Furniture_Turrets_TurbolaserBattery_Rank1.adr
   item_type: 29
-  category: 0
+  category: 212
   max_stack_size: 1000
   cost: 450
 
@@ -3232,7 +3232,7 @@
   slot: !Equipment None
   model_name: Furniture_Turrets_TurbolaserBattery_Rank2.adr
   item_type: 29
-  category: 0
+  category: 212
   max_stack_size: 1000
   cost: 500
 
@@ -3244,7 +3244,7 @@
   slot: !Equipment None
   model_name: Furniture_Turrets_TurbolaserBattery_Rank3.adr
   item_type: 29
-  category: 0
+  category: 212
   max_stack_size: 1000
   cost: 700
 
@@ -3256,7 +3256,7 @@
   slot: !Equipment None
   model_name: Furniture_Turrets_TurbolaserBattery_Rank4.adr
   item_type: 29
-  category: 0
+  category: 212
   max_stack_size: 1000
   cost: 750
 
@@ -3268,7 +3268,7 @@
   slot: !Equipment None
   model_name: Furniture_Turrets_TurbolaserBattery_Rank5.adr
   item_type: 29
-  category: 0
+  category: 212
   max_stack_size: 1000
   cost: 1000
 
@@ -3280,7 +3280,7 @@
   slot: !Equipment None
   model_name: Furniture_Hangar_MissileRack01.adr
   item_type: 29
-  category: 0
+  category: 208
   max_stack_size: 1000
   cost: 500
   members: true
@@ -3293,7 +3293,7 @@
   slot: !Equipment None
   model_name: Furniture_Hangar_Crates01.adr
   item_type: 29
-  category: 0
+  category: 208
   max_stack_size: 1000
   cost: 600
   members: true
@@ -3306,7 +3306,7 @@
   slot: !Equipment None
   model_name: Furniture_Hangar_Crates02.adr
   item_type: 29
-  category: 0
+  category: 208
   max_stack_size: 1000
   cost: 300
   members: true
@@ -3319,7 +3319,7 @@
   slot: !Equipment None
   model_name: Furniture_Hangar_Crates03.adr
   item_type: 29
-  category: 0
+  category: 208
   max_stack_size: 1000
   cost: 300
   members: true
@@ -3332,7 +3332,7 @@
   slot: !Equipment None
   model_name: Furniture_Hangar_Crates04.adr
   item_type: 29
-  category: 0
+  category: 208
   max_stack_size: 1000
   cost: 400
   members: true
@@ -3345,7 +3345,7 @@
   slot: !Equipment None
   model_name: Furniture_Hangar_InfestedBarrel01.adr
   item_type: 29
-  category: 0
+  category: 208
   max_stack_size: 1000
   cost: 1000
   members: true
@@ -3358,7 +3358,7 @@
   slot: !Equipment None
   model_name: Furniture_Hangar_Cannisters01.adr
   item_type: 29
-  category: 0
+  category: 208
   max_stack_size: 1000
   cost: 300
   members: true
@@ -3371,7 +3371,7 @@
   slot: !Equipment None
   model_name: Furniture_Hangar_LightPole01.adr
   item_type: 29
-  category: 0
+  category: 210
   max_stack_size: 1000
   cost: 150
   members: true
@@ -3384,7 +3384,7 @@
   slot: !Equipment None
   model_name: Furniture_TrainingRoom_TrainingWall01.adr
   item_type: 29
-  category: 0
+  category: 206
   max_stack_size: 1000
   cost: 200
   members: true
@@ -3647,7 +3647,7 @@
   slot: !Equipment None
   model_name: Furniture_TournamentTrophy_AttackCruiser.adr
   item_type: 29
-  category: 0
+  category: 213
   max_stack_size: 1000
 
 # Republic Defender Trophy Box
@@ -3658,7 +3658,7 @@
   slot: !Equipment None
   model_name: Furniture_TournamentTrophy_RepublicDefender.adr
   item_type: 29
-  category: 0
+  category: 213
   max_stack_size: 1000
 
 # Starfighter Trophy Box
@@ -3669,7 +3669,7 @@
   slot: !Equipment None
   model_name: Furniture_TournamentTrophy_Starfighter.adr
   item_type: 29
-  category: 0
+  category: 213
   max_stack_size: 1000
 
 # Jawa
@@ -3681,7 +3681,7 @@
   model_name: Holo_Jawa.adr
   texture_alias: Jawa
   item_type: 29
-  category: 0
+  category: 214
   max_stack_size: 1000
   cost: 200
 
@@ -3694,7 +3694,7 @@
   model_name: Holo_Bith.adr
   texture_alias: PeachWithKlooHorn
   item_type: 29
-  category: 0
+  category: 214
   max_stack_size: 1000
   cost: 200
 
@@ -3707,7 +3707,7 @@
   model_name: Holo_Gotal.adr
   texture_alias: BlueSuit
   item_type: 29
-  category: 0
+  category: 214
   max_stack_size: 1000
   cost: 200
 
@@ -3720,7 +3720,7 @@
   model_name: Holo_NPCGungan.adr
   texture_alias: GenericGreen
   item_type: 29
-  category: 0
+  category: 214
   max_stack_size: 1000
   cost: 200
 
@@ -3732,7 +3732,7 @@
   slot: !Equipment None
   model_name: Holo_Talz.adr
   item_type: 29
-  category: 0
+  category: 214
   max_stack_size: 1000
   cost: 200
 
@@ -3744,7 +3744,7 @@
   slot: !Equipment None
   model_name: Holo_GamorreanGuard.adr
   item_type: 29
-  category: 0
+  category: 214
   max_stack_size: 1000
   cost: 200
 
@@ -3782,7 +3782,7 @@
   slot: !Equipment None
   model_name: Furniture_Halloween_Lantern_Dooku_01.adr
   item_type: 29
-  category: 0
+  category: 211
   max_stack_size: 1000
   cost: 0
   members: true
@@ -3795,7 +3795,7 @@
   slot: !Equipment None
   model_name: Furniture_Halloween_Lantern_Generic_01.adr
   item_type: 29
-  category: 0
+  category: 211
   max_stack_size: 1000
   cost: 0
 
@@ -3807,7 +3807,7 @@
   slot: !Equipment None
   model_name: Furniture_Halloween_Lantern_Generic_02.adr
   item_type: 29
-  category: 0
+  category: 211
   max_stack_size: 1000
   cost: 0
   members: true
@@ -3820,7 +3820,7 @@
   slot: !Equipment None
   model_name: Furniture_Halloween_Lantern_Greivous_01.adr
   item_type: 29
-  category: 0
+  category: 211
   max_stack_size: 1000
   cost: 0
   members: true
@@ -3833,7 +3833,7 @@
   slot: !Equipment None
   model_name: Furniture_Halloween_Lantern_JediSymbol_01.adr
   item_type: 29
-  category: 0
+  category: 211
   max_stack_size: 1000
   cost: 0
 
@@ -3845,7 +3845,7 @@
   slot: !Equipment None
   model_name: Furniture_Halloween_Lantern_Ventress_01.adr
   item_type: 29
-  category: 0
+  category: 211
   max_stack_size: 1000
   cost: 0
 
@@ -3857,7 +3857,7 @@
   slot: !Equipment None
   model_name: Furniture_Halloween_ScareCrowBot_01.adr
   item_type: 29
-  category: 0
+  category: 211
   max_stack_size: 1000
   cost: 0
 
@@ -3869,7 +3869,7 @@
   slot: !Equipment None
   model_name: Furniture_Halloween_SpiderWeb_COL_01.adr
   item_type: 29
-  category: 0
+  category: 211
   max_stack_size: 1000
   cost: 0
 
@@ -3881,7 +3881,7 @@
   slot: !Equipment None
   model_name: Furniture_Halloween_SpiderWeb_COL_02.adr
   item_type: 29
-  category: 0
+  category: 211
   max_stack_size: 1000
   cost: 0
   members: true
@@ -3894,7 +3894,7 @@
   slot: !Equipment None
   model_name: Furniture_Halloween_SpiderWeb_COL_03.adr
   item_type: 29
-  category: 0
+  category: 211
   max_stack_size: 1000
   cost: 0
   members: true
@@ -3907,7 +3907,7 @@
   slot: !Equipment None
   model_name: Furniture_Halloween_SpiderWeb_COL_04.adr
   item_type: 29
-  category: 0
+  category: 211
   max_stack_size: 1000
   cost: 0
 
@@ -3919,7 +3919,7 @@
   slot: !Equipment None
   model_name: Furniture_Halloween_SpiderWeb_COL_05.adr
   item_type: 29
-  category: 0
+  category: 211
   max_stack_size: 1000
   cost: 0
   members: true
@@ -3932,7 +3932,7 @@
   slot: !Equipment None
   model_name: Furniture_WookieLifeDay_Garland_01.adr
   item_type: 29
-  category: 0
+  category: 211
   max_stack_size: 1000
   cost: 0
   members: true
@@ -3945,7 +3945,7 @@
   slot: !Equipment None
   model_name: Furniture_WookieLifeDay_HangingLights_01b.adr
   item_type: 29
-  category: 0
+  category: 211
   max_stack_size: 1000
   cost: 0
   members: true
@@ -3958,7 +3958,7 @@
   slot: !Equipment None
   model_name: Furniture_WookieLifeDay_HangingLights_02b.adr
   item_type: 29
-  category: 0
+  category: 211
   max_stack_size: 1000
   cost: 0
   members: true
@@ -3971,7 +3971,7 @@
   slot: !Equipment None
   model_name: Furniture_WookieLifeDay_HangingLights_04b.adr
   item_type: 29
-  category: 0
+  category: 211
   max_stack_size: 1000
   cost: 0
   members: true
@@ -3984,7 +3984,7 @@
   slot: !Equipment None
   model_name: Furniture_WookieLifeDay_HangingLights_05b.adr
   item_type: 29
-  category: 0
+  category: 211
   max_stack_size: 1000
   cost: 0
   members: true
@@ -3997,7 +3997,7 @@
   slot: !Equipment None
   model_name: Furniture_WookieLifeDay_HangingLights_09b.adr
   item_type: 29
-  category: 0
+  category: 211
   max_stack_size: 1000
   cost: 0
   members: true
@@ -4010,7 +4010,7 @@
   slot: !Equipment None
   model_name: Furniture_WookieLifeDay_Medium_Present_01.adr
   item_type: 29
-  category: 0
+  category: 211
   max_stack_size: 1000
   cost: 0
   members: true
@@ -4023,7 +4023,7 @@
   slot: !Equipment None
   model_name: Furniture_WookieLifeDay_StickLights_02.adr
   item_type: 29
-  category: 0
+  category: 211
   max_stack_size: 1000
   cost: 0
   members: true
@@ -4036,7 +4036,7 @@
   slot: !Equipment None
   model_name: Furniture_WookieLifeDay_HangingLights_03b.adr
   item_type: 29
-  category: 0
+  category: 211
   max_stack_size: 1000
   cost: 0
 
@@ -4048,7 +4048,7 @@
   slot: !Equipment None
   model_name: Furniture_WookieLifeDay_HangingLights_06b.adr
   item_type: 29
-  category: 0
+  category: 211
   max_stack_size: 1000
   cost: 0
 
@@ -4060,7 +4060,7 @@
   slot: !Equipment None
   model_name: Furniture_WookieLifeDay_HangingLights_07b.adr
   item_type: 29
-  category: 0
+  category: 211
   max_stack_size: 1000
   cost: 0
 
@@ -4072,7 +4072,7 @@
   slot: !Equipment None
   model_name: Furniture_WookieLifeDay_HangingLights_08b.adr
   item_type: 29
-  category: 0
+  category: 211
   max_stack_size: 1000
   cost: 0
 
@@ -4084,7 +4084,7 @@
   slot: !Equipment None
   model_name: Furniture_WookieLifeDay_Large_Present_01.adr
   item_type: 29
-  category: 0
+  category: 211
   max_stack_size: 1000
   cost: 0
 
@@ -4096,7 +4096,7 @@
   slot: !Equipment None
   model_name: Furniture_WookieLifeDay_Small_Present_01.adr
   item_type: 29
-  category: 0
+  category: 211
   max_stack_size: 1000
   cost: 0
 
@@ -4108,7 +4108,7 @@
   slot: !Equipment None
   model_name: Furniture_WookieLifeDay_StickLights_01.adr
   item_type: 29
-  category: 0
+  category: 211
   max_stack_size: 1000
   cost: 0
 
@@ -4120,7 +4120,7 @@
   slot: !Equipment None
   model_name: Furniture_WookieLifeDay_StickLights_03.adr
   item_type: 29
-  category: 0
+  category: 211
   max_stack_size: 1000
   cost: 0
 
@@ -4132,7 +4132,7 @@
   slot: !Equipment None
   model_name: Furniture_WookieLifeDay_WroshyrTree_01.adr
   item_type: 29
-  category: 0
+  category: 211
   max_stack_size: 1000
   cost: 0
 
@@ -4144,7 +4144,7 @@
   slot: !Equipment None
   model_name: Furniture_DisasterRelief_CherryTree_01.adr
   item_type: 29
-  category: 0
+  category: 208
   max_stack_size: 1000
 
 # Archive Panel
@@ -4155,7 +4155,7 @@
   slot: !Equipment None
   model_name: Furniture_Walls_ThinWall01_ArchivesBlue.adr
   item_type: 29
-  category: 0
+  category: 206
   max_stack_size: 1000
   cost: 50
 
@@ -4167,7 +4167,7 @@
   slot: !Equipment None
   model_name: Furniture_Walls_WallWithHole_GreyCut.adr
   item_type: 29
-  category: 0
+  category: 206
   max_stack_size: 1000
   cost: 50
 
@@ -4179,7 +4179,7 @@
   slot: !Equipment None
   model_name: Furniture_Walls_ThinWall01_BluePillLights.adr
   item_type: 29
-  category: 0
+  category: 206
   max_stack_size: 1000
   cost: 50
 
@@ -4191,7 +4191,7 @@
   slot: !Equipment None
   model_name: Furniture_Walls_ThinWall01_CorrugatedGrey.adr
   item_type: 29
-  category: 0
+  category: 206
   max_stack_size: 1000
   cost: 50
 
@@ -4203,7 +4203,7 @@
   slot: !Equipment None
   model_name: Furniture_Walls_ThinWall01_MaroonCitadel.adr
   item_type: 29
-  category: 0
+  category: 206
   max_stack_size: 1000
   cost: 50
 
@@ -4215,7 +4215,7 @@
   slot: !Equipment None
   model_name: Furniture_Walls_ThinWall01_OuterCorusant.adr
   item_type: 29
-  category: 0
+  category: 206
   max_stack_size: 1000
   cost: 50
 
@@ -4227,7 +4227,7 @@
   slot: !Equipment None
   model_name: Furniture_Walls_ThinWall01_CargoCautionPaint.adr
   item_type: 29
-  category: 0
+  category: 206
   max_stack_size: 1000
   cost: 200
   members: true
@@ -4240,7 +4240,7 @@
   slot: !Equipment None
   model_name: Furniture_Walls_ThinWall01_InteriorCorusant.adr
   item_type: 29
-  category: 0
+  category: 206
   max_stack_size: 1000
   cost: 250
   members: true
@@ -4253,7 +4253,7 @@
   slot: !Equipment None
   model_name: Furniture_Walls_ThinWall01_Rectangles.adr
   item_type: 29
-  category: 0
+  category: 206
   max_stack_size: 1000
   cost: 300
   members: true
@@ -4266,7 +4266,7 @@
   slot: !Equipment None
   model_name: Furniture_Walls_ThinWall01_SimpleGrey.adr
   item_type: 29
-  category: 0
+  category: 206
   max_stack_size: 1000
   cost: 200
   members: true
@@ -4279,7 +4279,7 @@
   slot: !Equipment None
   model_name: Furniture_Walls_ThinWall01_SquareTiles.adr
   item_type: 29
-  category: 0
+  category: 206
   max_stack_size: 1000
   cost: 250
   members: true
@@ -4292,7 +4292,7 @@
   slot: !Equipment None
   model_name: Furniture_MonCalamari_TrophyCase01.adr
   item_type: 29
-  category: 0
+  category: 213
   max_stack_size: 1000
 
 # Jedi Lounge Cafeteria Table
@@ -4363,7 +4363,7 @@
   slot: !Equipment None
   model_name: Housing_Furniture_Lounge_Lamp01.adr
   item_type: 29
-  category: 0
+  category: 210
   max_stack_size: 1000
   cost: 250
 
@@ -4375,7 +4375,7 @@
   slot: !Equipment None
   model_name: Housing_Furniture_Lounge_Banner06.adr
   item_type: 29
-  category: 0
+  category: 208
   max_stack_size: 1000
   cost: 500
 
@@ -4387,7 +4387,7 @@
   slot: !Equipment None
   model_name: Housing_Furniture_Lounge_Banner02.adr
   item_type: 29
-  category: 0
+  category: 208
   max_stack_size: 1000
   cost: 500
 
@@ -4399,7 +4399,7 @@
   slot: !Equipment None
   model_name: Housing_Furniture_Lounge_Banner01.adr
   item_type: 29
-  category: 0
+  category: 208
   max_stack_size: 1000
   cost: 500
 
@@ -4411,7 +4411,7 @@
   slot: !Equipment None
   model_name: Housing_Furniture_Lounge_Banner04.adr
   item_type: 29
-  category: 0
+  category: 208
   max_stack_size: 1000
   cost: 500
 
@@ -4646,7 +4646,7 @@
   slot: !Equipment None
   model_name: Furniture_BuildingSetCharacters_CharacterCubeL_Cody.adr
   item_type: 29
-  category: 0
+  category: 206
   max_stack_size: 1000
   cost: 1000
   members: true
@@ -4659,7 +4659,7 @@
   slot: !Equipment None
   model_name: Furniture_BuildingSetCharacters_CharacterCubeL_Rex.adr
   item_type: 29
-  category: 0
+  category: 206
   max_stack_size: 1000
   cost: 1000
   members: true
@@ -4672,7 +4672,7 @@
   slot: !Equipment None
   model_name: Furniture_BuildingSetCharacters_CrateL01_Cody.adr
   item_type: 29
-  category: 0
+  category: 206
   max_stack_size: 1000
   cost: 800
   members: true
@@ -4685,7 +4685,7 @@
   slot: !Equipment None
   model_name: Furniture_BuildingSetCharacters_CrateL01_Rex.adr
   item_type: 29
-  category: 0
+  category: 206
   max_stack_size: 1000
   cost: 800
   members: true
@@ -4698,7 +4698,7 @@
   slot: !Equipment None
   model_name: Furniture_BuildingSetCharacters_CrateM01_Cody.adr
   item_type: 29
-  category: 0
+  category: 206
   max_stack_size: 1000
   cost: 600
   members: true
@@ -4711,7 +4711,7 @@
   slot: !Equipment None
   model_name: Furniture_BuildingSetCharacters_CrateM01_Rex.adr
   item_type: 29
-  category: 0
+  category: 206
   max_stack_size: 1000
   cost: 600
   members: true
@@ -4724,7 +4724,7 @@
   slot: !Equipment None
   model_name: Furniture_BuildingSetCharacters_CrateSm01_Cody.adr
   item_type: 29
-  category: 0
+  category: 206
   max_stack_size: 1000
   cost: 400
   members: true
@@ -4737,7 +4737,7 @@
   slot: !Equipment None
   model_name: Furniture_BuildingSetCharacters_CrateSm01_Rex.adr
   item_type: 29
-  category: 0
+  category: 206
   max_stack_size: 1000
   cost: 400
   members: true
@@ -4750,7 +4750,7 @@
   slot: !Equipment None
   model_name: Furniture_BuildingSetCharacters_Panel_Cody.adr
   item_type: 29
-  category: 0
+  category: 206
   max_stack_size: 1000
   cost: 200
   members: true
@@ -4763,7 +4763,7 @@
   slot: !Equipment None
   model_name: Furniture_BuildingSetCharacters_Panel_Rex.adr
   item_type: 29
-  category: 0
+  category: 206
   max_stack_size: 1000
   cost: 200
   members: true
@@ -4776,7 +4776,7 @@
   slot: !Equipment None
   model_name: Furniture_BuildingSetAsteroid_BoxLarge01.adr
   item_type: 29
-  category: 0
+  category: 206
   max_stack_size: 1000
   cost: 600
   members: true
@@ -4789,7 +4789,7 @@
   slot: !Equipment None
   model_name: Furniture_BuildingSetAsteroid_BoxMedium01.adr
   item_type: 29
-  category: 0
+  category: 206
   max_stack_size: 1000
   cost: 500
   members: true
@@ -4802,7 +4802,7 @@
   slot: !Equipment None
   model_name: Furniture_BuildingSetAsteroid_BoxSmall01.adr
   item_type: 29
-  category: 0
+  category: 206
   max_stack_size: 1000
   cost: 400
   members: true
@@ -4815,7 +4815,7 @@
   slot: !Equipment None
   model_name: Furniture_BuildingSetAsteroid_Ceiling01.adr
   item_type: 29
-  category: 0
+  category: 206
   max_stack_size: 1000
   cost: 500
   members: true
@@ -4828,7 +4828,7 @@
   slot: !Equipment None
   model_name: Furniture_BuildingSetAsteroid_Door01.adr
   item_type: 29
-  category: 0
+  category: 206
   max_stack_size: 1000
   cost: 350
   members: true
@@ -4841,7 +4841,7 @@
   slot: !Equipment None
   model_name: Furniture_BuildingSetAsteroid_Floor01.adr
   item_type: 29
-  category: 0
+  category: 206
   max_stack_size: 1000
   cost: 250
   members: true
@@ -4854,7 +4854,7 @@
   slot: !Equipment None
   model_name: Furniture_BuildingSetAsteroid_Pipes01.adr
   item_type: 29
-  category: 0
+  category: 206
   max_stack_size: 1000
   cost: 300
   members: true
@@ -4867,7 +4867,7 @@
   slot: !Equipment None
   model_name: Furniture_BuildingSetAsteroid_SignalLight01.adr
   item_type: 29
-  category: 0
+  category: 206
   max_stack_size: 1000
   cost: 150
   members: true
@@ -4880,7 +4880,7 @@
   slot: !Equipment None
   model_name: Furniture_BuildingSetAsteroid_Wall01.adr
   item_type: 29
-  category: 0
+  category: 206
   max_stack_size: 1000
   cost: 200
   members: true
@@ -4893,7 +4893,7 @@
   slot: !Equipment None
   model_name: Furniture_BuildingSetAsteroid_Window01.adr
   item_type: 29
-  category: 0
+  category: 206
   max_stack_size: 1000
   cost: 300
   members: true
@@ -4906,7 +4906,7 @@
   slot: !Equipment None
   model_name: Furniture_BuildingSetUmbara_BoxLarge01.adr
   item_type: 29
-  category: 0
+  category: 206
   max_stack_size: 1000
   cost: 600
   members: true
@@ -4919,7 +4919,7 @@
   slot: !Equipment None
   model_name: Furniture_BuildingSetUmbara_BoxMedium01.adr
   item_type: 29
-  category: 0
+  category: 206
   max_stack_size: 1000
   cost: 500
   members: true
@@ -4932,7 +4932,7 @@
   slot: !Equipment None
   model_name: Furniture_BuildingSetUmbara_BoxSmall01.adr
   item_type: 29
-  category: 0
+  category: 206
   max_stack_size: 1000
   cost: 400
   members: true
@@ -4945,7 +4945,7 @@
   slot: !Equipment None
   model_name: Furniture_BuildingSetUmbara_Ceiling01.adr
   item_type: 29
-  category: 0
+  category: 206
   max_stack_size: 1000
   cost: 500
   members: true
@@ -4958,7 +4958,7 @@
   slot: !Equipment None
   model_name: Furniture_BuildingSetUmbara_Door01.adr
   item_type: 29
-  category: 0
+  category: 206
   max_stack_size: 1000
   cost: 350
   members: true
@@ -4971,7 +4971,7 @@
   slot: !Equipment None
   model_name: Furniture_BuildingSetUmbara_Floor01.adr
   item_type: 29
-  category: 0
+  category: 206
   max_stack_size: 1000
   cost: 250
   members: true
@@ -5010,7 +5010,7 @@
   slot: !Equipment None
   model_name: Furniture_BuildingSetUmbara_Wall01.adr
   item_type: 29
-  category: 0
+  category: 206
   max_stack_size: 1000
   cost: 200
   members: true
@@ -5023,7 +5023,7 @@
   slot: !Equipment None
   model_name: Furniture_BuildingSetUmbara_Window01.adr
   item_type: 29
-  category: 0
+  category: 206
   max_stack_size: 1000
   cost: 300
   members: true
@@ -5102,7 +5102,7 @@
   slot: !Equipment None
   model_name: Holo_SuperBattleDroid.adr
   item_type: 29
-  category: 0
+  category: 214
   max_stack_size: 1000
   cost: 200
 
@@ -5115,7 +5115,7 @@
   model_name: Holo_BattleDroid.adr
   texture_alias: Soldier
   item_type: 29
-  category: 0
+  category: 214
   max_stack_size: 1000
   cost: 200
 
@@ -5128,7 +5128,7 @@
   model_name: Holo_CommandoDroid.adr
   texture_alias: Soldier
   item_type: 29
-  category: 0
+  category: 214
   max_stack_size: 1000
   cost: 200
 
@@ -5141,7 +5141,7 @@
   model_name: Holo_Droideka.adr
   texture_alias: Destroyer
   item_type: 29
-  category: 0
+  category: 214
   max_stack_size: 1000
   cost: 200
 
@@ -5153,7 +5153,7 @@
   slot: !Equipment None
   model_name: Furniture_StairSet_CCWSpiralRailing5M.adr
   item_type: 29
-  category: 0
+  category: 206
   max_stack_size: 1000
   cost: 250
   members: true
@@ -5166,7 +5166,7 @@
   slot: !Equipment None
   model_name: Furniture_StairSet_CCWSpiralStairs5M.adr
   item_type: 29
-  category: 0
+  category: 206
   max_stack_size: 1000
   cost: 750
   members: true
@@ -5179,7 +5179,7 @@
   slot: !Equipment None
   model_name: Furniture_StairSet_CWSpiralRailing5M.adr
   item_type: 29
-  category: 0
+  category: 206
   max_stack_size: 1000
   cost: 250
   members: true
@@ -5192,7 +5192,7 @@
   slot: !Equipment None
   model_name: Furniture_StairSet_CWSpiralStairs5M.adr
   item_type: 29
-  category: 0
+  category: 206
   max_stack_size: 1000
   cost: 750
   members: true
@@ -5205,7 +5205,7 @@
   slot: !Equipment None
   model_name: Furniture_StairSet_Railing2M.adr
   item_type: 29
-  category: 0
+  category: 206
   max_stack_size: 1000
   cost: 100
   members: true
@@ -5218,7 +5218,7 @@
   slot: !Equipment None
   model_name: Furniture_StairSet_Railing3M.adr
   item_type: 29
-  category: 0
+  category: 206
   max_stack_size: 1000
   cost: 200
   members: true
@@ -5231,7 +5231,7 @@
   slot: !Equipment None
   model_name: Furniture_StairSet_Stairs2M.adr
   item_type: 29
-  category: 0
+  category: 206
   max_stack_size: 1000
   cost: 250
   members: true
@@ -5244,7 +5244,7 @@
   slot: !Equipment None
   model_name: Furniture_StairSet_Stairs3M.adr
   item_type: 29
-  category: 0
+  category: 206
   max_stack_size: 1000
   cost: 450
   members: true
@@ -5258,7 +5258,7 @@
   model_name: Holo_CaptainAckbar.adr
   texture_alias: Ackbar
   item_type: 29
-  category: 0
+  category: 214
   max_stack_size: 1000
   cost: 200
   members: true
@@ -5272,7 +5272,7 @@
   model_name: Holo_Karkarodon.adr
   texture_alias: Brown
   item_type: 29
-  category: 0
+  category: 214
   max_stack_size: 1000
   cost: 200
   members: true
@@ -5285,7 +5285,7 @@
   slot: !Equipment None
   model_name: Holo_NossorRi.adr
   item_type: 29
-  category: 0
+  category: 214
   max_stack_size: 1000
   cost: 200
   members: true
@@ -5324,7 +5324,7 @@
   slot: !Equipment None
   model_name: JediTemple_Hangar_ZephyrG.adr
   item_type: 29
-  category: 0
+  category: 44
   max_stack_size: 1000
   cost: 500
   members: true
@@ -5337,7 +5337,7 @@
   slot: !Equipment None
   model_name: Furniture_Panels_MarbleWall01.adr
   item_type: 29
-  category: 0
+  category: 206
   max_stack_size: 1000
   cost: 100
 
@@ -5349,7 +5349,7 @@
   slot: !Equipment None
   model_name: Furniture_Panels_RockWall01.adr
   item_type: 29
-  category: 0
+  category: 206
   max_stack_size: 1000
   cost: 100
 
@@ -5361,7 +5361,7 @@
   slot: !Equipment None
   model_name: Furniture_Panels_WoodWindow01.adr
   item_type: 29
-  category: 0
+  category: 206
   max_stack_size: 1000
   cost: 100
 
@@ -5373,7 +5373,7 @@
   slot: !Equipment None
   model_name: Furniture_Panels_EnergyWall01.adr
   item_type: 29
-  category: 0
+  category: 206
   max_stack_size: 1000
   cost: 100
 
@@ -5385,7 +5385,7 @@
   slot: !Equipment None
   model_name: Furniture_Panels_MarbleBlueWall01.adr
   item_type: 29
-  category: 0
+  category: 206
   max_stack_size: 1000
   cost: 100
 
@@ -5397,7 +5397,7 @@
   slot: !Equipment None
   model_name: Furniture_Panels_PowerWall01.adr
   item_type: 29
-  category: 0
+  category: 206
   max_stack_size: 1000
   cost: 100
 
@@ -5409,7 +5409,7 @@
   slot: !Equipment None
   model_name: Furniture_MeditationTree01.adr
   item_type: 29
-  category: 0
+  category: 208
   max_stack_size: 1000
   cost: 0
 
@@ -5421,7 +5421,7 @@
   slot: !Equipment None
   model_name: Furniture_MeditationTree02.adr
   item_type: 29
-  category: 0
+  category: 208
   max_stack_size: 1000
   cost: 0
 
@@ -5529,7 +5529,7 @@
   slot: !Equipment None
   model_name: Holo_MortisDaughterGriffin.adr
   item_type: 29
-  category: 0
+  category: 214
   max_stack_size: 1000
   cost: 200
   members: true
@@ -5542,7 +5542,7 @@
   slot: !Equipment None
   model_name: Holo_MortisSonGargoyle.adr
   item_type: 29
-  category: 0
+  category: 214
   max_stack_size: 1000
   cost: 200
   members: true
@@ -5555,7 +5555,7 @@
   slot: !Equipment None
   model_name: Char_CloneSeason4NPC.adr
   item_type: 29
-  category: 0
+  category: 214
   max_stack_size: 1000
   cost: 400
   members: true
@@ -5568,7 +5568,7 @@
   slot: !Equipment None
   model_name: Holo_HuttZiro.adr
   item_type: 29
-  category: 0
+  category: 214
   max_stack_size: 1000
   cost: 200
   members: true
@@ -5581,7 +5581,7 @@
   slot: !Equipment None
   model_name: Holo_HuttJabba.adr
   item_type: 29
-  category: 0
+  category: 214
   max_stack_size: 1000
   cost: 200
   members: true
@@ -5630,7 +5630,7 @@
   slot: !Equipment None
   model_name: Furniture_Umbara_HangarLight01.adr
   item_type: 29
-  category: 0
+  category: 210
   max_stack_size: 1000
   members: true
 
@@ -5693,7 +5693,7 @@
   slot: !Equipment None
   model_name: Furniture_Felucia_Lamp.adr
   item_type: 29
-  category: 0
+  category: 210
   max_stack_size: 1000
   cost: 300
   members: true
@@ -5746,7 +5746,7 @@
   model_name: Holo_Ithorian.adr
   texture_alias: Ithorian
   item_type: 29
-  category: 0
+  category: 214
   max_stack_size: 1000
   cost: 200
   members: true
@@ -5759,7 +5759,7 @@
   slot: !Equipment None
   model_name: Holo_IthorianSpectro.adr
   item_type: 29
-  category: 0
+  category: 214
   max_stack_size: 1000
   cost: 200
   members: true

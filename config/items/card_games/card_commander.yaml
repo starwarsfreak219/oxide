@@ -6,7 +6,7 @@
   icon_set_id: 1646
   slot: !Equipment None
   item_type: 1
-  category: 0
+  category: 301
   cost: 3000
 
 # Silver Pyramid Holocron
@@ -16,7 +16,7 @@
   icon_set_id: 1332
   slot: !Equipment None
   item_type: 1
-  category: 0
+  category: 301
   cost: 1000
 
 # Gold Pyramid Holocron
@@ -26,7 +26,7 @@
   icon_set_id: 1329
   slot: !Equipment None
   item_type: 1
-  category: 0
+  category: 301
   cost: 2000
 
 # Silver Cube Holocron
@@ -36,7 +36,7 @@
   icon_set_id: 1331
   slot: !Equipment None
   item_type: 1
-  category: 0
+  category: 301
   cost: 1500
 
 # Gold Cube Holocron
@@ -46,7 +46,7 @@
   icon_set_id: 1328
   slot: !Equipment None
   item_type: 1
-  category: 0
+  category: 301
   cost: 3000
 
 # Card Commander: Heroes and Villains Series 1
@@ -56,7 +56,7 @@
   icon_set_id: 1956
   slot: !Equipment None
   item_type: 1
-  category: 0
+  category: 301
   cost: 5000
 
 # Gold Dodecahedron Holocron
@@ -66,7 +66,7 @@
   icon_set_id: 1644
   slot: !Equipment None
   item_type: 1
-  category: 0
+  category: 301
   cost: 4000
 
 # Silver Dodecahedron Holocron
@@ -76,7 +76,7 @@
   icon_set_id: 1645
   slot: !Equipment None
   item_type: 1
-  category: 0
+  category: 301
   cost: 2000
 
 # Card Commander Booster Pack II
@@ -86,5 +86,5 @@
   icon_set_id: 1647
   slot: !Equipment None
   item_type: 1
-  category: 0
+  category: 301
   cost: 3000

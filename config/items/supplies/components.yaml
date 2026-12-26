@@ -4,7 +4,7 @@
   name_id: 53676
   icon_set_id: 3601
   slot: !Equipment None
-  item_type: 1
+  item_type: 31
   category: 79
   max_stack_size: 1000
   cost: 100
@@ -14,7 +14,7 @@
   name_id: 53675
   icon_set_id: 3603
   slot: !Equipment None
-  item_type: 1
+  item_type: 31
   category: 79
   max_stack_size: 1000
   cost: 10

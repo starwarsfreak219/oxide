@@ -7,7 +7,7 @@
   slot: !Equipment None
   model_name: Char_ProtocolDroid3PO.adr
   item_type: 1
-  category: 0
+  category: 50
 
 # F1-V3L
 - guid: 542
@@ -17,7 +17,7 @@
   slot: !Equipment None
   model_name: Char_MouseDroid.adr
   item_type: 1
-  category: 0
+  category: 50
   cost: 1000
 
 # PR-0B07
@@ -28,7 +28,7 @@
   slot: !Equipment None
   model_name: Char_ProbeDroid.adr
   item_type: 1
-  category: 0
+  category: 50
   cost: 3000
 
 # 5T-U85
@@ -39,7 +39,7 @@
   slot: !Equipment None
   model_name: Char_PowerDroid.adr
   item_type: 1
-  category: 0
+  category: 50
   cost: 3000
   members: true
 
@@ -51,7 +51,7 @@
   slot: !Equipment None
   model_name: Char_AstroMechR2.adr
   item_type: 1
-  category: 0
+  category: 50
   cost: 4000
   members: true
 
@@ -64,7 +64,7 @@
   # Likely Char_AstroMechR2.adr with a texture alias for the model.
   model_name: 3D_R3S6.agr
   item_type: 1
-  category: 0
+  category: 50
   cost: 3000
 
 # B3-3P5
@@ -75,7 +75,7 @@
   slot: !Equipment None
   model_name: Char_AstroMechR4.adr
   item_type: 1
-  category: 0
+  category: 50
 
 # M1-L0
 - guid: 548
@@ -86,7 +86,7 @@
   # Likely Char_AstroMechR4.adr with a texture alias for the model.
   model_name: 3D_R4J1.agr
   item_type: 1
-  category: 0
+  category: 50
   cost: 3000
 
 # B0-LT5
@@ -97,7 +97,7 @@
   slot: !Equipment None
   model_name: Char_AstroMechR5.adr
   item_type: 1
-  category: 0
+  category: 50
   cost: 2000
 
 # N0-80T
@@ -108,7 +108,7 @@
   slot: !Equipment None
   model_name: 3D_TC14.agr
   item_type: 1
-  category: 0
+  category: 50
 
 # N-30H
 - guid: 551
@@ -118,7 +118,7 @@
   slot: !Equipment None
   model_name: 3D_TC3.agr
   item_type: 1
-  category: 0
+  category: 50
   cost: 3000
 
 # J3-3V3
@@ -129,7 +129,7 @@
   slot: !Equipment None
   model_name: 3D_TC70.agr
   item_type: 1
-  category: 0
+  category: 50
   cost: 2000
 
 # D-0T
@@ -140,7 +140,7 @@
   slot: !Equipment None
   model_name: 3D_TC2.agr
   item_type: 1
-  category: 0
+  category: 50
 
 # BR-3R
 - guid: 554
@@ -150,7 +150,7 @@
   slot: !Equipment None
   model_name: Char_LEPServantDroid.adr
   item_type: 1
-  category: 0
+  category: 50
   cost: 2000
 
 # 5P-0T
@@ -161,7 +161,7 @@
   slot: !Equipment None
   model_name: Char_ATAT.adr
   item_type: 1
-  category: 0
+  category: 50
   cost: 3000
 
 # T0-D0
@@ -172,7 +172,7 @@
   slot: !Equipment None
   model_name: Char_TechnoServiceDroid.adr
   item_type: 1
-  category: 0
+  category: 50
   cost: 4000
   members: true
 
@@ -185,7 +185,7 @@
   # Likely Char_AstroMechR2.adr with a texture alias for the model.
   model_name: 3D_R2KT.agr
   item_type: 1
-  category: 0
+  category: 50
   cost: 3000
 
 # B3-T4
@@ -196,7 +196,7 @@
   slot: !Equipment None
   model_name: 3D_B3T4.agr
   item_type: 1
-  category: 0
+  category: 50
 
 # RA-7
 - guid: 998
@@ -206,7 +206,7 @@
   slot: !Equipment None
   model_name: Char_DeathStarDroidR7.adr
   item_type: 1
-  category: 0
+  category: 50
 
 # 1M-AU5
 - guid: 2092
@@ -216,7 +216,7 @@
   slot: !Equipment None
   model_name: Char_MouseDroidGold.adr
   item_type: 1
-  category: 0
+  category: 50
 
 # J-4CK
 - guid: 2114
@@ -226,7 +226,7 @@
   slot: !Equipment None
   model_name: Grp_R4_Pumpkin.agr
   item_type: 1
-  category: 0
+  category: 50
   cost: 4000
   members: true
 
@@ -238,7 +238,7 @@
   slot: !Equipment None
   model_name: Grp_R4_CandyCorn.agr
   item_type: 1
-  category: 0
+  category: 50
   cost: 3000
 
 # 6R-0WL
@@ -249,7 +249,7 @@
   slot: !Equipment None
   model_name: Grp_R2_Wampa.agr
   item_type: 1
-  category: 0
+  category: 50
   cost: 3000
 
 # P3-NUT
@@ -260,7 +260,7 @@
   slot: !Equipment None
   model_name: Grp_R2_Nutcracker.agr
   item_type: 1
-  category: 0
+  category: 50
   cost: 3000
 
 # H3-4RT
@@ -271,7 +271,7 @@
   slot: !Equipment None
   model_name: Grp_R2_Valentine.agr
   item_type: 1
-  category: 0
+  category: 50
   cost: 3000
 
 # 7L-VN
@@ -282,7 +282,7 @@
   slot: !Equipment None
   model_name: Grp_R2_711Promo.agr
   item_type: 1
-  category: 0
+  category: 50
 
 # DU-3
 - guid: 3080
@@ -292,7 +292,7 @@
   slot: !Equipment None
   model_name: Char_PitDroid.adr
   item_type: 1
-  category: 0
+  category: 50
   cost: 3000
 
 # K0-5D
@@ -303,7 +303,7 @@
   slot: !Equipment None
   model_name: Char_GladiatorDroid.adr
   item_type: 1
-  category: 0
+  category: 50
   cost: 3000
 
 # BR-RR
@@ -314,6 +314,6 @@
   slot: !Equipment None
   model_name: 3D_BRRR.agr
   item_type: 1
-  category: 0
+  category: 50
   cost: 8000
   members: true

@@ -103,39 +103,32 @@ definitions:
   #
   # Inventory -> My Gear
   #
+  # Goods & Services - Inventory - Not confirmed.
+  - guid: 97
+    name_id: 54534
+    icon_set_id: 3802
+    sort_order: 1
+    visible: true
+
+  # Card Games - Inventory - Not confirmed.
+  - guid: 301
+    name_id: 54535
+    icon_set_id: 3803
+    sort_order: 2
+    visible: true
+
   # Mounts & Companions - Inventory?
   - guid: 77
     name_id: 54536
     icon_set_id: 678
-    sort_order: 1
+    sort_order: 3
     visible: true
 
   # Supplies - Inventory
   - guid: 503
     name_id: 54537
     icon_set_id: 3805
-    sort_order: 2
-    visible: true
-
-  # My Gear - Inventory
-  - guid: 92
-    name_id: 1219
-    icon_set_id: 424
-    sort_order: 3
-    visible: true
-
-  # Actions - Inventory
-  - guid: 69
-    name_id: 1225
-    icon_set_id: 1167
     sort_order: 4
-    visible: true
-
-  # Mission Tokens
-  - guid: 114
-    name_id: 54332
-    icon_set_id: 3728
-    sort_order: 5
     visible: true
 
   # Housing (Testing) - Unconfirmed ID
@@ -143,41 +136,222 @@ definitions:
   - guid: 39
     name_id: 1222
     icon_set_id: 1229
+    sort_order: 5
+    visible: true
+
+  # My Gear - Inventory
+  - guid: 92
+    name_id: 1219
+    icon_set_id: 424
     sort_order: 6
+    visible: true
+
+  # Actions - Inventory
+  - guid: 69
+    name_id: 1225
+    icon_set_id: 1167
+    sort_order: 7
+    visible: true
+
+  # Mission Tokens
+  - guid: 114
+    name_id: 54332
+    icon_set_id: 3728
+    sort_order: 8
     visible: true
 
   # Vehicles - Inventory
   - guid: 68
     name_id: 1224
     icon_set_id: 428
-    sort_order: 7
-    visible: true
+    sort_order: 9
+    visible: false
 
   #
   # Inventory -> Housing (Testing)
   #
+  # Houses
+  - guid: 29
+    name_id: 32455
+    icon_set_id: 1229
+    sort_order: 1
+    visible: true
+
+  # Modules
+  - guid: 31
+    name_id: 1234
+    icon_set_id: 671
+    sort_order: 2
+    visible: true
+
   # My Furniture
   - guid: 65
     name_id: 8506
     icon_set_id: 423
+    sort_order: 3
+    visible: true
+
+  #
+  # Inventory -> Housing (Testing) -> Modules
+  #
+  # Jedi Living Quarters Modules
+  - guid: 82
+    name_id: 3820
+    icon_set_id: 1995
+    sort_order: 1
+    visible: true
+
+  # Attack Cruiser Modules
+  - guid: 87
+    name_id: 5625
+    icon_set_id: 1994
+    sort_order: 2
+    visible: true
+
+  #
+  # Inventory -> Housing (Testing) -> Furniture
+  #
+  # Chairs
+  - guid: 40
+    name_id: 316
+    icon_set_id: 786
     sort_order: 6
+    visible: true
+
+  # Tables
+  - guid: 41
+    name_id: 317
+    icon_set_id: 787
+    sort_order: 7
+    visible: true
+
+  # Sofas
+  - guid: 42
+    name_id: 318
+    icon_set_id: 788
+    sort_order: 8
+    visible: true
+
+  # Beds
+  - guid: 43
+    name_id: 319
+    icon_set_id: 789
+    sort_order: 9
+    visible: true
+
+  # Misc
+  - guid: 44
+    name_id: 320
+    icon_set_id: 790
+    sort_order: 3
+    visible: true
+
+  # Building Materials - Unconfirmed
+  - guid: 206
+    name_id: 45240
+    icon_set_id: 2174
+    sort_order: 1
+    visible: true
+
+  # Computers
+  - guid: 207
+    name_id: 45243
+    icon_set_id: 2175
+    sort_order: 4
+    visible: true
+
+  # Decorations - Unconfirmed
+  - guid: 208
+    name_id: 45241
+    icon_set_id: 2176
+    sort_order: 2
+    visible: true
+
+  # Game Cabinets - Unconfirmed
+  - guid: 209
+    name_id: 45245
+    icon_set_id: 2177
+    sort_order: 13
+    visible: true
+
+  # Lighting - Unconfirmed
+  - guid: 210
+    name_id: 45242
+    icon_set_id: 2178
+    sort_order: 5
+    visible: true
+
+  # Holiday - Unconfirmed
+  - guid: 211
+    name_id: 45246
+    icon_set_id: 2179
+    sort_order: 10
+    visible: true
+
+  # Turrets - Unconfirmed
+  - guid: 212
+    name_id: 45244
+    icon_set_id: 2180
+    sort_order: 11
+    visible: true
+
+  # Trophies - Unconfirmed and Unlikely
+  - guid: 213
+    name_id: 2933
+    icon_set_id: 2362
+    sort_order: 12
+    visible: true
+
+  # Guests - Unconfirmed and Unlikely
+  - guid: 214
+    name_id: 4250
+    icon_set_id: 2381
+    sort_order: 14
     visible: true
 
   #
   # Inventory -> Mounts & Companions
   #
+  # Droids - Inventory
+  - guid: 50
+    name_id: 1247
+    icon_set_id: 678
+    sort_order: 1
+    visible: true
+
   # Droid Parts - Inventory
   - guid: 67
     name_id: 1235
     icon_set_id: 667
-    sort_order: 1
+    sort_order: 2
+    visible: true
+
+  # Creatures - Inventory
+  - guid: 51
+    name_id: 43526
+    icon_set_id: 1855
+    sort_order: 3
     visible: true
 
   # Creature Gear - Inventory
   - guid: 74
     name_id: 43527
     icon_set_id: 1854
-    sort_order: 2
+    sort_order: 4
+    visible: true
+
+  # Sidekicks - Inventory
+  - guid: 52
+    name_id: 4251
+    icon_set_id: 2407
+    sort_order: 5
+    visible: true
+
+  # Mounts - Inventory
+  - guid: 94
+    name_id: 4483
+    icon_set_id: 2585
+    sort_order: 6
     visible: true
 
   #
@@ -260,58 +434,27 @@ definitions:
     visible: true
 
   #
-  # Inventory -> Furniture
+  # Inventory -> Goods & Services
   #
-  # Chairs
-  - guid: 40
-    name_id: 316
-    icon_set_id: 786
+  # Battle Classes - Inventory
+  - guid: 28
+    name_id: 53009
+    icon_set_id: 3123
     sort_order: 1
     visible: true
 
-  # Tables
-  - guid: 41
-    name_id: 317
-    icon_set_id: 787
-    sort_order: 2
-    visible: true
-
-  # Sofas
-  - guid: 42
-    name_id: 318
-    icon_set_id: 788
-    sort_order: 3
-    visible: true
-
-  # Beds
-  - guid: 43
-    name_id: 319
-    icon_set_id: 789
-    sort_order: 4
-    visible: true
-
-  # Misc
-  - guid: 44
-    name_id: 320
-    icon_set_id: 790
-    sort_order: 5
-    visible: true
-
-  #
-  # Inventory -> Vehicles
-  #
   # Speeders - Inventory
   - guid: 37
     name_id: 8508
     icon_set_id: 683
-    sort_order: 1
+    sort_order: 2
     visible: true
 
   # Ships - Inventory
   - guid: 38
     name_id: 8509
     icon_set_id: 428
-    sort_order: 2
+    sort_order: 3
     visible: true
 
   #
@@ -341,8 +484,8 @@ definitions:
     sort_order: 2
     visible: true
 
-  # Card Games
-  - guid: 500
+  # Card Games - Unconfirmed
+  - guid: 300
     name_id: 54535
     icon_set_id: 3803
     sort_order: 3
@@ -651,60 +794,60 @@ definitions:
   #
   # My Gear - Testing
   #
-  - guid: 28
-    name_id: 50480
-    icon_set_id: 1213
-    sort_order: 7
-    visible: true
+  # - guid: 28
+  #   name_id: 50480
+  #   icon_set_id: 1213
+  #   sort_order: 7
+  #   visible: false
   # Does not show up in the My Character Menu? V
   # name_id 50 does not show up in the menu...
-  - guid: 50
-    name_id: 50479
-    icon_set_id: 1213
-    sort_order: 7
-    visible: true
+  # - guid: 50
+  #   name_id: 50479
+  #   icon_set_id: 1213
+  #   sort_order: 7
+  #   visible: true
   # Does not show up in the My Character Menu? V
   # name_id 51 does not show up in the menu...
-  - guid: 51
-    name_id: 50479
-    icon_set_id: 1213
-    sort_order: 8
-    visible: true
+  # - guid: 51
+  #   name_id: 50479
+  #   icon_set_id: 1213
+  #   sort_order: 8
+  #   visible: true
   # Does not show up in the My Character Menu? V
   # name_id 52 does not show up in the menu...
-  - guid: 52
-    name_id: 50479
-    icon_set_id: 1213
-    sort_order: 9
-    visible: true
+  # - guid: 52
+  #   name_id: 50479
+  #   icon_set_id: 1213
+  #   sort_order: 9
+  #   visible: true
   # Does not show up in the My Character Menu? V
   # name_id 56 does not show up in the menu...
   - guid: 56
     name_id: 50479
     icon_set_id: 1213
     sort_order: 10
-    visible: true
+    visible: false
   # Does not show up in the My Character Menu? V
   # name_id 57 does not show up in the menu...
   - guid: 57
     name_id: 50479
     icon_set_id: 1213
     sort_order: 11
-    visible: true
+    visible: false
   # Does not show up in the My Character Menu? V
   # name_id 58 does not show up in the menu...
   - guid: 58
     name_id: 50479
     icon_set_id: 1213
     sort_order: 12
-    visible: true
+    visible: false
   # Does not show up in the My Character Menu? V
   # name_id 59 does not show up in the menu...
   - guid: 59
     name_id: 50479
     icon_set_id: 1213
     sort_order: 13
-    visible: true
+    visible: false
   # Does not show up in the My Character Menu? V
   # name_id 79 does not show up in the menu...
   # Components
@@ -715,32 +858,32 @@ definitions:
   #   visible: true
   # Does not show up in the My Character Menu? V
   # name_id 94 does not show up in the menu...
-  - guid: 94
-    name_id: 50479
-    icon_set_id: 1213
-    sort_order: 15
-    visible: true
+  # - guid: 94
+  #   name_id: 50479
+  #   icon_set_id: 1213
+  #   sort_order: 15
+  #   visible: true
   # Does not show up in the My Character Menu? V
   # name_id 97 does not show up in the menu...
-  - guid: 97
-    name_id: 50479
-    icon_set_id: 1213
-    sort_order: 16
-    visible: true
+  # - guid: 97
+  #   name_id: 50479
+  #   icon_set_id: 1213
+  #   sort_order: 16
+  #   visible: true
   # Does not show up in the My Character Menu? V
   # name_id 118 does not show up in the menu...
   - guid: 118
     name_id: 50479
     icon_set_id: 1213
     sort_order: 17
-    visible: true
+    visible: false
   # Does not show up in the My Character Menu? V
   # name_id 119 does not show up in the menu...
   - guid: 119
     name_id: 50479
     icon_set_id: 1213
     sort_order: 18
-    visible: true
+    visible: false
 
 relations:
   # Store = 2     --- Item Sets use this category
@@ -1026,37 +1169,88 @@ relations:
     child_guid: 22
 
   #
-  # Housing - Inventory
+  # Modules
   #
-  # Housing - Inventory -> Chairs - Inventory
+  # Modules -> Jedi Living Quarters Modules
+  - parent_guid: 31
+    child_guid: 82
+
+  # Modules -> Attack Cruiser Modules
+  - parent_guid: 31
+    child_guid: 87
+
+  #
+  # My Furniture
+  #
+  # My Furniture -> Chairs - Inventory
   - parent_guid: 65
     child_guid: 40
 
-  # Housing - Inventory -> Tables - Inventory
+  # My Furniture -> Tables - Inventory
   - parent_guid: 65
     child_guid: 41
 
-  # Housing - Inventory -> Sofas - Inventory
+  # My Furniture -> Sofas - Inventory
   - parent_guid: 65
     child_guid: 42
 
-  # Housing - Inventory -> Beds - Inventory
+  # My Furniture -> Beds - Inventory
   - parent_guid: 65
     child_guid: 43
 
-  # Housing - Inventory -> Misc - Inventory
+  # My Furniture -> Misc - Inventory
   - parent_guid: 65
     child_guid: 44
 
+  # My Furniture -> Building Materials - Inventory - Unconfirmed
+  - parent_guid: 65
+    child_guid: 206
+
+  # My Furniture -> Computers - Inventory
+  - parent_guid: 65
+    child_guid: 207
+
+  # My Furniture -> Decorations - Inventory - Unconfirmed
+  - parent_guid: 65
+    child_guid: 208
+
+  # My Furniture -> Game Cabinets - Inventory - Unconfirmed
+  - parent_guid: 65
+    child_guid: 209
+
+  # My Furniture -> Lighting - Inventory - Unconfirmed
+  - parent_guid: 65
+    child_guid: 210
+
+  # My Furniture -> Holiday - Inventory - Unconfirmed
+  - parent_guid: 65
+    child_guid: 211
+
+  # My Furniture -> Turrets - Inventory - Unconfirmed
+  - parent_guid: 65
+    child_guid: 212
+
+  # My Furniture -> Trophies - Inventory - Unconfirmed and Unlikely
+  - parent_guid: 65
+    child_guid: 213
+
+  # My Furniture -> Guests - Inventory - Unconfirmed and Unlikely
+  - parent_guid: 65
+    child_guid: 214
+
   #
-  # Vehicles - Inventory
+  # Goods & Services - Inventory
   #
-  # Vehicles - Inventory -> Speeders - Inventory
-  - parent_guid: 68
+  # Goods & Services - Inventory -> Battle Classes - Inventory
+  - parent_guid: 97
+    child_guid: 28
+
+  # Goods & Services - Inventory -> Speeders - Inventory
+  - parent_guid: 97
     child_guid: 37
 
-  # Vehicles - Inventory -> Ships - Inventory
-  - parent_guid: 68
+  # Goods & Services - Inventory -> Ships - Inventory
+  - parent_guid: 97
     child_guid: 38
 
   #
@@ -1077,6 +1271,14 @@ relations:
   #
   # My Gear
   #
+  # My Gear -> Goods & Services - Inventory
+  - parent_guid: 70
+    child_guid: 97
+
+  # My Gear -> Card Games - Inventory
+  - parent_guid: 70
+    child_guid: 301
+
   # My Gear -> Mounts & Companions - Inventory
   - parent_guid: 70
     child_guid: 77
@@ -1084,6 +1286,22 @@ relations:
   # My Gear -> Supplies - Inventory
   - parent_guid: 70
     child_guid: 503
+
+  # My Gear -> Housing
+  - parent_guid: 70
+    child_guid: 39
+
+  # My Gear -> Housing -> Houses
+  - parent_guid: 39
+    child_guid: 29
+
+  # My Gear -> Housing -> Modules
+  - parent_guid: 39
+    child_guid: 31
+
+  # My Gear -> Housing -> Furniture
+  - parent_guid: 39
+    child_guid: 65
 
   # My Gear -> Gear
   - parent_guid: 70
@@ -1101,56 +1319,64 @@ relations:
   - parent_guid: 70
     child_guid: 68
 
-  # My Gear -> Housing
-  - parent_guid: 70
-    child_guid: 39
-
-  # My Gear -> Housing -> Furniture
-  - parent_guid: 39
-    child_guid: 65
-
   #
   # My Gear - Testing
   #
   # - parent_guid: 70
   #   child_guid: 39
-  - parent_guid: 70
-    child_guid: 28
-  - parent_guid: 70
-    child_guid: 50
-  - parent_guid: 70
-    child_guid: 51
-  - parent_guid: 70
-    child_guid: 52
-  - parent_guid: 70
-    child_guid: 56
-  - parent_guid: 70
-    child_guid: 57
-  - parent_guid: 70
-    child_guid: 58
-  - parent_guid: 70
-    child_guid: 59
+  # - parent_guid: 70
+  #   child_guid: 28
+  # - parent_guid: 70
+  #   child_guid: 50
+  # - parent_guid: 70
+  #   child_guid: 51
+  # - parent_guid: 70
+  #   child_guid: 52
+  # - parent_guid: 70
+  #   child_guid: 56
+  # - parent_guid: 70
+  #   child_guid: 57
+  # - parent_guid: 70
+  #   child_guid: 58
+  # - parent_guid: 70
+  #   child_guid: 59
   # - parent_guid: 70
   #   child_guid: 79
-  - parent_guid: 70
-    child_guid: 94
-  - parent_guid: 70
-    child_guid: 97
-  - parent_guid: 70
-    child_guid: 118
-  - parent_guid: 70
-    child_guid: 119
+  # - parent_guid: 70
+  #   child_guid: 94
+  # - parent_guid: 70
+  #   child_guid: 97
+  # - parent_guid: 70
+  #   child_guid: 118
+  # - parent_guid: 70
+  #   child_guid: 119
 
   #
   # Mounts & Companions - Inventory
   #
+  # Mounts & Companions - Inventory -> Droids - Inventory
+  - parent_guid: 77
+    child_guid: 50
+
   # Mounts & Companions - Inventory -> Droid Parts - Inventory
   - parent_guid: 77
     child_guid: 67
 
+  # Mounts & Companions - Inventory -> Creatures - Inventory
+  - parent_guid: 77
+    child_guid: 51
+
   # Mounts & Companions - Inventory -> Creature Gear - Inventory
   - parent_guid: 77
     child_guid: 74
+
+  # Mounts & Companions - Inventory -> Sidekicks - Inventory
+  - parent_guid: 77
+    child_guid: 52
+
+  # Mounts & Companions - Inventory -> Mounts - Inventory
+  - parent_guid: 77
+    child_guid: 94
 
   #
   # Gear
@@ -1190,11 +1416,11 @@ relations:
   # Card Games
   #
   # Card Games -> Card Commander
-  - parent_guid: 500
+  - parent_guid: 300
     child_guid: 80
 
   # Card Games -> Card Assault
-  - parent_guid: 500
+  - parent_guid: 300
     child_guid: 504
 
   #

@@ -6,7 +6,7 @@
   icon_set_id: 1587
   slot: !Equipment None
   item_type: 0
-  category: 34
+  category: 29
   cost: 10000
 
 # Kamino Lot
@@ -16,7 +16,7 @@
   icon_set_id: 2159
   slot: !Equipment None
   item_type: 0
-  category: 34
+  category: 29
   cost: 3000
 
 # Mustafar Lot
@@ -26,7 +26,7 @@
   icon_set_id: 1751
   slot: !Equipment None
   item_type: 0
-  category: 34
+  category: 29
   cost: 3000
 
 # Ryloth Lot
@@ -36,7 +36,7 @@
   icon_set_id: 1798
   slot: !Equipment None
   item_type: 0
-  category: 34
+  category: 29
   cost: 3000
 
 # Iceberg Three Lot
@@ -46,7 +46,7 @@
   icon_set_id: 2133
   slot: !Equipment None
   item_type: 0
-  category: 34
+  category: 29
   cost: 3000
 
 # Asteroid Lot
@@ -56,7 +56,7 @@
   icon_set_id: 2450
   slot: !Equipment None
   item_type: 0
-  category: 34
+  category: 29
   cost: 3000
 
 # Umbaran Lot
@@ -66,7 +66,7 @@
   icon_set_id: 2501
   slot: !Equipment None
   item_type: 0
-  category: 34
+  category: 29
   cost: 3000
 
 # Felucian Lot
@@ -76,5 +76,5 @@
   icon_set_id: 2694
   slot: !Equipment None
   item_type: 0
-  category: 34
+  category: 29
   cost: 3000

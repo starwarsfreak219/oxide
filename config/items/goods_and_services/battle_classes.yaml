@@ -6,7 +6,7 @@
   icon_set_id: 3119
   slot: !Equipment None
   item_type: 1
-  category: 0
+  category: 28
   cost: 3000
 
 # Mercenary
@@ -16,5 +16,5 @@
   icon_set_id: 3121
   slot: !Equipment None
   item_type: 1
-  category: 0
+  category: 28
   cost: 3000

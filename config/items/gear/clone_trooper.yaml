@@ -2841,7 +2841,7 @@
   slot: !Equipment Feet
   model_name: Wear_Human_<gender>_Feet_CloneBoots.adr
   texture_alias: White
-  item_type: 1
+  item_type: 16
   category: 63
   cost: 150
 

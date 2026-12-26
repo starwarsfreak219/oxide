@@ -7,7 +7,7 @@
   slot: !Equipment None
   # model_name:
   item_type: 1
-  category: 0
+  category: 52
   cost: 3000
 
 # Jynx
@@ -18,7 +18,7 @@
   slot: !Equipment None
   # model_name:
   item_type: 1
-  category: 0
+  category: 52
   cost: 3000
 
 # Klug
@@ -29,5 +29,5 @@
   slot: !Equipment None
   # model_name:
   item_type: 1
-  category: 0
+  category: 52
   cost: 3000
