@@ -224,17 +224,17 @@ jedi_temple:
       new_dialog:
         dialog_message_id: 15011
         speaker_animation_id: 2223
-        zoom: 18
+        zoom: 18.0803
         camera_placement:
-          x: -330.9
-          y: 11.473
-          z: 1783.75
-          w: 1.0
+          x: -330.7121
+          y: 11.4821
+          z: 1783.5618
+          w: 1
         look_at:
-          x: -326.75
-          y: 12.35
-          z: 1775.617
-          w: 1.0
+          x: -326.9076
+          y: 12.3455
+          z: 1775.6481
+          w: 1
         choices:
           - button_key: Droid Programming
             button_text_id: 3793
@@ -244,16 +244,16 @@ jedi_temple:
       new_dialog:
         dialog_message_id: 15006
         speaker_animation_id: 2225
-        zoom: 23.25
+        zoom: 24.0218
         camera_placement:
-          x: -333.8
-          y: 11.58
-          z: 1787.15
+          x: -333.5675
+          y: 11.5859
+          z: 1787.4009
           w: 1.0
         look_at:
-          x: -328.0
-          y: 11.58
-          z: 1795.25
+          x: -327.9894
+          y: 11.5691
+          z: 1795.2424
           w: 1.0
         choices:
           - button_key: Infiltration
@@ -264,16 +264,16 @@ jedi_temple:
       new_dialog:
         dialog_message_id: 15015
         speaker_animation_id: 2202
-        zoom: 12
+        zoom: 10.2846
         camera_placement:
-          x: -350.0
-          y: 11.75
-          z: 1781.45
+          x: -350.0603
+          y: 11.6901
+          z: 1782.5437
           w: 1.0
         look_at:
-          x: -349.8
-          y: 12.1
-          z: 1775.4371
+          x: -349.8062
+          y: 12.1115
+          z: 1775.4377
           w: 1.0
         choices:
           - button_key: Rocket Rescue
