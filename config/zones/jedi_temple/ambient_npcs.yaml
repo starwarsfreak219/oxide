@@ -3233,14 +3233,14 @@ jedi_temple:
       possible_model_ids:
         - 2025
       pos:
-        x: -336.8
+        x: -336.7947
         y: 10.24573
-        z: 1783.5
+        z: 1783.4777
         w: 1
       rot:
-        x: 0.20
+        x: 0.091088
         y: 0
-        z: -0.97
+        z: -0.995843
         w: 0
     # Aqua Clone
     workshop_ambient_2:
@@ -3326,16 +3326,16 @@ jedi_temple:
     # Zabrak Jedi in Brown Robes
     workshop_ambient_7:
       possible_model_ids:
-        - 2025
+        - 2027
       pos:
-        x: -336.7947
-        y: 10.24573
-        z: 1783.4777
+        x: -335.2814
+        y: 10.3081
+        z: 1780.2107
         w: 1
       rot:
-        x: 0.091088
+        x: -0.523853
         y: 0
-        z: -0.995843
+        z: 0.851809
         w: 0
     # Togruta Jedi in White Robes
     workshop_ambient_8:
