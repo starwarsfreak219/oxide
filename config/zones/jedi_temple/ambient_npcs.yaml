@@ -3141,6 +3141,7 @@ jedi_temple:
         y: 0
         z: 0.7551633
         w: 0
+    # https://youtu.be/64u_Qy7WYpY?si=kGvWAPJvYUgaULt8
     workshop_hydrospanner:
       model_id: 969
       pos:
@@ -3154,6 +3155,13 @@ jedi_temple:
         z: -0.79921
         w: 0
       stand_animation_id: 2556
+      interact_radius: 5
+      move_to_interact_offset: 4.9
+      one_shot_interaction:
+        player_reaction:
+          animation_id: 3014
+        one_shot_animation_id: 2557
+        duration_millis: 7000
     # Pink Astromech Droid
     workshop_ambient_droid_1:
       possible_model_ids:
@@ -3298,17 +3306,6 @@ jedi_temple:
         y: 0
         z: 0.426636
         w: 0
-      stand_animation_id: 2540
-      tickable_procedures:
-        nod:
-          is_interruptible: false
-          steps:
-            - one_shot_animation_id: 3008
-              min_duration_millis: 1000
-        empty:
-          weight: 588
-          steps:
-            - min_duration_millis: 15000
     # Human Jedi in Tan Robes
     workshop_ambient_6:
       possible_model_ids:
